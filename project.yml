@@ -6,9 +6,13 @@ options:
     iOS: "17.0"
     macOS: "14.0"
 
+# 그룹에 넣어야 xcodegen 이 매번 같은 ID 를 준다 (안 넣으면 TEMP_ ID 가 바뀌어 트리가 더러워진다).
+fileGroups:
+  - Config
+
 configFiles:
-  Debug: Version.xcconfig
-  Release: Version.xcconfig
+  Debug: Config/Version.xcconfig
+  Release: Config/Version.xcconfig
 
 settings:
   base:

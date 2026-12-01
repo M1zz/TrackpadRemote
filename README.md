@@ -421,5 +421,5 @@ Mac은 Mission Control·스페이스 전환을 세 손가락과 네 손가락 �
 
 DeployBar 앱 이름 `트랙폰`. 레포가 원본이다 — `APPSTORE.md`(스토어 문구 · 심사 메모),
 `RELEASE_NOTES.md`, `docs/screenshots/marketing/ko`, `docs/screenshots/creative/ko`.
-버전은 `Version.xcconfig` 하나가 두 앱 모두의 번호다(DeployBar 가 고친다).
+버전은 `Config/Version.xcconfig` 하나가 두 앱 모두의 번호다(DeployBar 가 고친다).
 헤더·검색 결과는 `python3 scripts/make_creative_assets.py ko` 로 다시 만든다.

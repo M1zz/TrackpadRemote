@@ -41,7 +41,7 @@ for arg in "$@"; do
 done
 
 if [ -z "$VERSION" ]; then
-  VERSION=$(awk -F' *= *' '/^MARKETING_VERSION/ {print $2; exit}' Version.xcconfig)
+  VERSION=$(awk -F' *= *' '/^MARKETING_VERSION/ {print $2; exit}' Config/Version.xcconfig)
 fi
 if [ -z "$VERSION" ]; then
   echo "could not read MARKETING_VERSION from Version.xcconfig; pass a version" >&2
