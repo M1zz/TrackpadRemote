@@ -74,6 +74,16 @@ How to test:
 
 The Mac app is distributed outside the Mac App Store because posting pointer events to other apps requires the Accessibility API, which does not work with the App Sandbox. No account, login or in-app purchase. No data leaves the two devices.
 
+Purpose and audience: the app turns an iPhone into a wireless trackpad for a Mac. It is for Mac users who have no trackpad at hand, who control a Mac connected to a TV or projector from the couch or while presenting, or whose mouse battery has run out. It gives them the same gestures as a Magic Trackpad (click, right-click, drag, scroll, pinch zoom, Mission Control, App Expose, Spaces) without buying extra hardware.
+
+External services: none. The two devices talk directly over Apple's MultipeerConnectivity framework on the local network (Wi-Fi or peer-to-peer Bluetooth). There is no server, analytics, advertising, authentication, payment or AI service.
+
+Regional differences: none. The app works the same in every region.
+
+Regulated industry or third-party material: not applicable. The app contains no third-party content.
+
+No account registration, login or user-generated content, so there are no account deletion, reporting or blocking flows.
+
 ## 연령 등급
 
 <!-- 내용 문항이 전부 '해당 없음' 인 앱이면 아래 줄의 주석을 풀어라.
