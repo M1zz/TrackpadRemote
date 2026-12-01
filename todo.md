@@ -43,3 +43,9 @@
 - [x] 여러 손가락이 한 이벤트에 닿을 때 탭 타이머가 시작 안 되던 문제, 남은 두 손가락이 스크롤로 읽히던 문제 수정
 - [ ] 실기기(iPhone + Mac)에서 제스처 확인 — 특히 F11 데스크탑 보기와 엄지 핀치 임계값(30pt)
 - [ ] (검토) 두 손가락 페이지 앞/뒤 — 스크롤 이벤트 phase 필드
+
+## App Store 배포 (DeployBar)
+- [x] DeployBar 등록 (`apps.json` 에 `트랙폰`) · `deploy.env` · `Version.xcconfig` · `scripts/predeploy.sh`(두 앱 빌드)
+- [x] `APPSTORE.md`(ko · 심사 메모) · `RELEASE_NOTES.md` 2026.49.1
+- [x] 스크린샷을 `docs/screenshots/marketing/ko` 로 옮김, 헤더·검색 결과 `docs/screenshots/creative/ko`
+- [ ] (사람) 연령 등급 · 앱 개인정보 라벨(수집 없음)

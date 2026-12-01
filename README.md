@@ -166,9 +166,9 @@ python3 Tools/make_screenshots.py ios       # 한쪽만: ios / mac
 
 | 폴더 | 크기 | 내용 |
 |---|---|---|
-| `Screenshots/iOS` | 1242×2688 (6.5" 세로) | 트랙패드 / 클릭 / 스크롤·확대 / 세 손가락 / 자동 연결 / 설정 |
-| `Screenshots/macOS` | 2880×1800 | 메뉴 막대 + iPhone / 대기 메뉴 / 제스처 / 1:1 연결 |
-| `Screenshots/captures` | — | 합성에 쓰는 원본 캡처. 커밋해 두므로 캡션만 고칠 땐 `capture` 불필요 |
+| `docs/screenshots/marketing/ko` | 1242×2688 (6.5" 세로) | 트랙패드 / 클릭 / 스크롤·확대 / 세 손가락 / 자동 연결 / 설정 |
+| `docs/screenshots/macOS` | 2880×1800 | 메뉴 막대 + iPhone / 대기 메뉴 / 제스처 / 1:1 연결 |
+| `docs/screenshots/raw/ko` | — | 합성에 쓰는 원본 캡처. 커밋해 두므로 캡션만 고칠 땐 `capture` 불필요 |
 
 - **iOS 화면은 진짜 앱이다.** Debug 빌드는 실행 인자로 화면을 연출한다 —
   `-screenshotState connected|searching`, `-screenshotSettings YES`. 이때는 브라우징을
@@ -416,3 +416,10 @@ Mac은 Mission Control·스페이스 전환을 세 손가락과 네 손가락 �
 - 상대 이동 모드 토글 — 절대 매핑은 조준은 빠르지만 정밀 작업엔 불리하다
 - 다중 모니터에서 매핑 대상 디스플레이 선택
 - 미러링 모드 (ScreenCaptureKit + Network.framework QUIC — MC 스트림은 대역폭이 불안정해서 비추)
+
+## iPhone 앱 배포 (App Store)
+
+DeployBar 앱 이름 `트랙폰`. 레포가 원본이다 — `APPSTORE.md`(스토어 문구 · 심사 메모),
+`RELEASE_NOTES.md`, `docs/screenshots/marketing/ko`, `docs/screenshots/creative/ko`.
+버전은 `Version.xcconfig` 하나가 두 앱 모두의 번호다(DeployBar 가 고친다).
+헤더·검색 결과는 `python3 scripts/make_creative_assets.py ko` 로 다시 만든다.

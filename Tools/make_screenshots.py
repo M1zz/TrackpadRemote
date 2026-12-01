@@ -2,11 +2,11 @@
 """Build the App Store screenshots, iOS and macOS as separate sets.
 
     python3 Tools/make_screenshots.py capture   # 1. real iOS screens from the simulator
-    python3 Tools/make_screenshots.py           # 2. compose -> Screenshots/iOS, Screenshots/macOS
+    python3 Tools/make_screenshots.py           # 2. compose -> docs/screenshots/marketing/ko, docs/screenshots/macOS
 
 The iOS pages frame genuine captures of the app. The Debug build stages each
 screen from a launch argument (`-screenshotState`, `-screenshotSettings`), so no
-Mac has to be on the network. Captures land in Screenshots/captures and are
+Mac has to be on the network. Captures land in docs/screenshots/raw/ko and are
 kept, so step 2 alone re-renders captions and layout without a simulator.
 
 The Mac app is a menu bar extra: there is no window to capture and an NSMenu
@@ -30,8 +30,9 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 from make_app_icons import BLUE_BOTTOM, BLUE_TOP, cursor_polygon, linear_gradient
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-OUT = os.path.join(ROOT, "Screenshots")
-CAPTURES = os.path.join(OUT, "captures")
+OUT = os.path.join(ROOT, "docs", "screenshots")
+# DeployBar uploads docs/screenshots/marketing/<locale>/ as the store page.
+CAPTURES = os.path.join(OUT, "raw", "ko")
 
 # App Store Connect sizes.
 IOS_SIZE = (1242, 2688)     # 6.5" iPhone, portrait
@@ -425,7 +426,7 @@ IOS_PAGES = [
 
 
 def compose_ios():
-    out_dir = os.path.join(OUT, "iOS")
+    out_dir = os.path.join(OUT, "marketing", "ko")
     os.makedirs(out_dir, exist_ok=True)
     for page in IOS_PAGES:
         canvas = backdrop(IOS_SIZE)
