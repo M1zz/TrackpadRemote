@@ -22,13 +22,26 @@
 		DF806B8DDD164D35126AC648 /* Assets-iOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43ADF6A9C78EFCC0B90395BA /* Assets-iOS.xcassets */; };
 		E1E110D6E5933166A834FDCB /* CompanionWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50F97AD7F247A0462175479F /* CompanionWindow.swift */; };
 		E3EE9B8D074B54D77A107AD3 /* EventInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDAAAAF3104DE590AFF569FA /* EventInjector.swift */; };
+		F19E566706273C5B88DFB217 /* ReviewDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4D13E88CEE9D174359AF47 /* ReviewDemoUITests.swift */; };
 		F593EE0C2A3666787C57D8B6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEF6DDD6AC41522FBDC6217E /* ContentView.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		B7A02D02B66A541C2267BF08 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 542628EB0CAB7973083054B6 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BFED3B56D04450D1048E1A12;
+			remoteInfo = TrackpadRemote;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		007DF4A1A7B7950F18D8BAE2 /* CompanionLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionLinks.swift; sourceTree = "<group>"; };
 		2D69C600F1886E4FA0C130DD /* PadSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PadSettings.swift; sourceTree = "<group>"; };
 		3415F9AAFB2A8F435DE01BEF /* Assets-macOS.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets-macOS.xcassets"; sourceTree = "<group>"; };
+		3E4D13E88CEE9D174359AF47 /* ReviewDemoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewDemoUITests.swift; sourceTree = "<group>"; };
+		4028D9C8E12D10D29398615D /* TrackpadRemoteUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TrackpadRemoteUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		43ADF6A9C78EFCC0B90395BA /* Assets-iOS.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets-iOS.xcassets"; sourceTree = "<group>"; };
 		4859DCE736F35F9470B6D4C3 /* TrackpadServerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadServerApp.swift; sourceTree = "<group>"; };
 		50EE9A835306792F44F6684C /* TrackpadRemoteApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadRemoteApp.swift; sourceTree = "<group>"; };
@@ -50,6 +63,7 @@
 			isa = PBXGroup;
 			children = (
 				A9CCE1427DE3737E6A9D8EB1 /* TrackpadRemote.app */,
+				4028D9C8E12D10D29398615D /* TrackpadRemoteUITests.xctest */,
 				9D90DCF8D7AE3B6EAEF89DBC /* TrackpadServer.app */,
 			);
 			name = Products;
@@ -79,6 +93,14 @@
 			path = iOS;
 			sourceTree = "<group>";
 		};
+		72DAB7D6EF0AD381C351D466 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				3E4D13E88CEE9D174359AF47 /* ReviewDemoUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
 		733ADDCB94E04B99FD893011 /* Shared */ = {
 			isa = PBXGroup;
 			children = (
@@ -104,6 +126,7 @@
 				66E1B165AFBB435BB864A9F7 /* macOS */,
 				F0ED606FF6BF4338AA886AA8 /* Resources */,
 				733ADDCB94E04B99FD893011 /* Shared */,
+				72DAB7D6EF0AD381C351D466 /* UITests */,
 				098FF1EB6EA2704F6AA2A7A9 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -120,6 +143,24 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		699756560406C415AB748458 /* TrackpadRemoteUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 17B70E1D54060186A7BC3DB8 /* Build configuration list for PBXNativeTarget "TrackpadRemoteUITests" */;
+			buildPhases = (
+				E9217997A7905EA3623753A0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D65819782DDC9A160FD6BE17 /* PBXTargetDependency */,
+			);
+			name = TrackpadRemoteUITests;
+			packageProductDependencies = (
+			);
+			productName = TrackpadRemoteUITests;
+			productReference = 4028D9C8E12D10D29398615D /* TrackpadRemoteUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
 		9281F9858763C3E38B663A9B /* TrackpadServer */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = DB25F55726F858D86E4F5DA5 /* Build configuration list for PBXNativeTarget "TrackpadServer" */;
@@ -165,6 +206,11 @@
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
+					699756560406C415AB748458 = {
+						DevelopmentTeam = QGAQ3AY3R3;
+						ProvisioningStyle = Automatic;
+						TestTargetID = BFED3B56D04450D1048E1A12;
+					};
 					9281F9858763C3E38B663A9B = {
 						DevelopmentTeam = QGAQ3AY3R3;
 						ProvisioningStyle = Automatic;
@@ -190,6 +236,7 @@
 			projectRoot = "";
 			targets = (
 				BFED3B56D04450D1048E1A12 /* TrackpadRemote */,
+				699756560406C415AB748458 /* TrackpadRemoteUITests */,
 				9281F9858763C3E38B663A9B /* TrackpadServer */,
 			);
 		};
@@ -243,7 +290,23 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		E9217997A7905EA3623753A0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F19E566706273C5B88DFB217 /* ReviewDemoUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D65819782DDC9A160FD6BE17 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BFED3B56D04450D1048E1A12 /* TrackpadRemote */;
+			targetProxy = B7A02D02B66A541C2267BF08 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		5306B9AF9621ADD8BD612C94 /* Debug */ = {
@@ -451,9 +514,52 @@
 			};
 			name = Debug;
 		};
+		EE236B7DEA5A85D7F8350EC2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.TrackpadRemote.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TrackpadRemote;
+			};
+			name = Debug;
+		};
+		FD069602E40968B1C241CD52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.TrackpadRemote.UITests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+				TEST_TARGET_NAME = TrackpadRemote;
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		17B70E1D54060186A7BC3DB8 /* Build configuration list for PBXNativeTarget "TrackpadRemoteUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				EE236B7DEA5A85D7F8350EC2 /* Debug */,
+				FD069602E40968B1C241CD52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		4D8B915C2BA945534AD03271 /* Build configuration list for PBXProject "TrackpadRemote" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (

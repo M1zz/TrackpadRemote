@@ -64,6 +64,23 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: NO
         ENABLE_PREVIEWS: YES
+    scheme:
+      testTargets:
+        - TrackpadRemoteUITests
+
+  # App Review 시연 영상을 실기기에서 손 없이 찍는 UI 테스트 (UITests/ReviewDemoUITests.swift)
+  TrackpadRemoteUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: UITests
+    dependencies:
+      - target: TrackpadRemote
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leeo.TrackpadRemote.UITests
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
 
   TrackpadServer:
     type: application
