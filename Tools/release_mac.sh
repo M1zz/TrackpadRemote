@@ -11,7 +11,7 @@
 #
 #   usage: Tools/release_mac.sh [version] [--no-publish]
 #
-#   version      defaults to MARKETING_VERSION in project.yml
+#   version      defaults to MARKETING_VERSION in Version.xcconfig
 #   --no-publish stops after stapling, leaving the zip in build/ (dry run)
 #
 # One-time setup is documented in README.md ("Mac 앱 배포"). Two things must
@@ -41,10 +41,10 @@ for arg in "$@"; do
 done
 
 if [ -z "$VERSION" ]; then
-  VERSION=$(awk '/MARKETING_VERSION/ {gsub(/"/, "", $2); print $2; exit}' project.yml)
+  VERSION=$(awk -F' *= *' '/^MARKETING_VERSION/ {print $2; exit}' Version.xcconfig)
 fi
 if [ -z "$VERSION" ]; then
-  echo "could not read MARKETING_VERSION from project.yml; pass a version" >&2
+  echo "could not read MARKETING_VERSION from Version.xcconfig; pass a version" >&2
   exit 1
 fi
 
@@ -83,7 +83,7 @@ if [ "$PUBLISH" -eq 1 ]; then
   command -v gh >/dev/null || die "gh CLI not installed (brew install gh)"
   gh auth status >/dev/null 2>&1 || die "gh is not logged in (gh auth login)"
   if gh release view "$TAG" >/dev/null 2>&1; then
-    die "Release $TAG already exists. Bump MARKETING_VERSION in project.yml,
+    die "Release $TAG already exists. Bump MARKETING_VERSION in Version.xcconfig,
        or delete the release: gh release delete $TAG --cleanup-tag"
   fi
 fi

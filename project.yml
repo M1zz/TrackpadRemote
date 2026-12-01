@@ -34,6 +34,9 @@ targets:
       path: Resources/TrackpadRemote-Info.plist
       properties:
         CFBundleDisplayName: Trackpad
+        # Version.xcconfig 가 원본이다 — 숫자를 여기 박으면 배포 번호가 빌드에 안 들어간다.
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         LSApplicationCategoryType: public.app-category.utilities
         UILaunchScreen: {}
         # Landscape only: the pad is a 1:1 scale model of a landscape desktop,
@@ -69,6 +72,9 @@ targets:
       path: Resources/TrackpadServer-Info.plist
       properties:
         CFBundleDisplayName: TrackpadServer
+        # Version.xcconfig 가 원본이다 — 숫자를 여기 박으면 배포 번호가 빌드에 안 들어간다.
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
         # Required by App Store Connect validation, and Finder/Launch Services
         # use it to file the app. Utilities is the right bucket for a menu bar
         # input helper.
