@@ -9,6 +9,7 @@
 import Foundation
 import MultipeerConnectivity
 import AppKit
+import SystemConfiguration
 import os
 
 private let serverLog = Logger(subsystem: "com.hyunholee.TrackpadServer", category: "server")
@@ -33,7 +34,9 @@ final class ServerManager: NSObject, ObservableObject {
         return false
     }
 
-    private let peerID = MCPeerID(displayName: Host.current().localizedName ?? "Mac")
+    // Host.current() resolves the host's network names and can block the main
+    // thread for seconds at launch; the computer name comes from a local store.
+    private let peerID = MCPeerID(displayName: ServiceConfig.peerDisplayName(SCDynamicStoreCopyComputerName(nil, nil) as String?, fallback: "Mac"))
     private var session: MCSession!
     private var advertiser: MCNearbyServiceAdvertiser!
     // Reached from the nonisolated packet callback, which must not hop to the

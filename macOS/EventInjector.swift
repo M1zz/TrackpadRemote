@@ -92,13 +92,15 @@ final class EventInjector: @unchecked Sendable {
             guard let self else { return }
             switch packet.type {
             case .moveRelative:
-                self.move(byNormalized: CGPoint(x: CGFloat(packet.a), y: CGFloat(packet.b)))
+                // A full swipe across the pad is 1; clamping keeps the Int64 delta fields from overflowing.
+                self.move(byNormalized: CGPoint(x: CGFloat(max(-1, min(packet.a, 1))),
+                                                y: CGFloat(max(-1, min(packet.b, 1)))))
             case .leftClick:
-                self.click(button: .left, count: Int64(packet.a))
+                self.click(button: .left, count: Self.clickCount(packet.a))
             case .rightClick:
-                self.click(button: .right, count: Int64(packet.a))
+                self.click(button: .right, count: Self.clickCount(packet.a))
             case .scroll:
-                self.scroll(dx: Int32(packet.a.rounded()), dy: Int32(packet.b.rounded()))
+                self.scroll(dx: Self.scrollPixels(packet.a), dy: Self.scrollPixels(packet.b))
             case .dragBegin:
                 self.dragBegin()
             case .dragEnd:
@@ -115,6 +117,15 @@ final class EventInjector: @unchecked Sendable {
                 break   // Mac sends this; it never receives it.
             }
         }
+    }
+
+    /// Packet values come from another device; out-of-range floats trap Int conversions.
+    private static func clickCount(_ value: Float) -> Int64 {
+        Int64(max(1, min(value, 3)))
+    }
+
+    private static func scrollPixels(_ value: Float) -> Int32 {
+        Int32(max(-10_000, min(value, 10_000)).rounded())
     }
 
     // MARK: - Injection

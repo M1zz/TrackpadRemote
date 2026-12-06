@@ -26,7 +26,7 @@ final class ConnectionManager: NSObject, ObservableObject {
     /// this so the 1:1 map isn't stretched. Defaults to 16:10 until the Mac says.
     @Published var desktopAspect: CGFloat = 1.6
 
-    private let peerID = MCPeerID(displayName: UIDevice.current.name)
+    private let peerID = MCPeerID(displayName: ServiceConfig.peerDisplayName(UIDevice.current.name, fallback: "iPhone"))
     // `send(_:)` is nonisolated so touch events can be forwarded without a main-actor hop.
     // MCSession is internally thread-safe, so unchecked access is fine here.
     private nonisolated(unsafe) var session: MCSession!

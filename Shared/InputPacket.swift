@@ -94,9 +94,14 @@ struct InputPacket {
         let yBits = data.subdata(in: (base + 5)..<(base + 9))
             .withUnsafeBytes { $0.load(as: UInt32.self) }
 
+        let a = Float(bitPattern: UInt32(littleEndian: xBits))
+        let b = Float(bitPattern: UInt32(littleEndian: yBits))
+        // Bytes off the network: NaN or infinity would trap the Mac's Int conversions.
+        guard a.isFinite, b.isFinite else { return nil }
+
         self.type = type
-        self.a = Float(bitPattern: UInt32(littleEndian: xBits))
-        self.b = Float(bitPattern: UInt32(littleEndian: yBits))
+        self.a = a
+        self.b = b
     }
 }
 
@@ -104,4 +109,15 @@ enum ServiceConfig {
     /// Must match NSBonjourServices in BOTH Info.plists:
     /// _trackpad-rc._tcp and _trackpad-rc._udp
     static let serviceType = "trackpad-rc"
+
+    /// MCPeerID raises an exception for an empty name or one over 63 UTF-8 bytes,
+    /// and device names are whatever the user typed. Cut on a character boundary.
+    static func peerDisplayName(_ name: String?, fallback: String) -> String {
+        var result = ""
+        for character in name ?? "" {
+            guard result.utf8.count + String(character).utf8.count <= 63 else { break }
+            result.append(character)
+        }
+        return result.isEmpty ? fallback : result
+    }
 }
