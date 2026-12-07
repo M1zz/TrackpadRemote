@@ -7,9 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		40FEC58CF9B8F641F7BCE3B5 /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 807EC7CED695C6AF65BFF31A /* AppShortcuts.xcstrings */; };
 		552CFD7F47489491CD27F7D6 /* ConnectionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 890806947BB9E168011462D1 /* ConnectionManager.swift */; };
 		58377C0F916C887612B71909 /* CompanionLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 007DF4A1A7B7950F18D8BAE2 /* CompanionLinks.swift */; };
 		639D2731EE1F95C4A7E96DC7 /* PadSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D69C600F1886E4FA0C130DD /* PadSettings.swift */; };
+		72914DA188560468E050DDB3 /* TrackpadIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = C85EB9AFFCC2D9D1182E6E41 /* TrackpadIntents.swift */; };
 		75081F6138C6CA138BB44AA1 /* InputPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADF3C34B1EC97BB56A75D09D /* InputPacket.swift */; };
 		7CEAA3C74D2DB1EB514E7F4F /* ServerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675E954C434223DF36E62BDC /* ServerManager.swift */; };
 		956DA37122244AA3E2D0C283 /* InputPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADF3C34B1EC97BB56A75D09D /* InputPacket.swift */; };
@@ -22,6 +24,7 @@
 		DF806B8DDD164D35126AC648 /* Assets-iOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43ADF6A9C78EFCC0B90395BA /* Assets-iOS.xcassets */; };
 		E1E110D6E5933166A834FDCB /* CompanionWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50F97AD7F247A0462175479F /* CompanionWindow.swift */; };
 		E3EE9B8D074B54D77A107AD3 /* EventInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDAAAAF3104DE590AFF569FA /* EventInjector.swift */; };
+		EAEEF42FD269FEB76B4BD05A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */; };
 		F19E566706273C5B88DFB217 /* ReviewDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4D13E88CEE9D174359AF47 /* ReviewDemoUITests.swift */; };
 		F593EE0C2A3666787C57D8B6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEF6DDD6AC41522FBDC6217E /* ContentView.swift */; };
 /* End PBXBuildFile section */
@@ -48,13 +51,16 @@
 		50F97AD7F247A0462175479F /* CompanionWindow.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionWindow.swift; sourceTree = "<group>"; };
 		675E954C434223DF36E62BDC /* ServerManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ServerManager.swift; sourceTree = "<group>"; };
 		683B3112F22EC572C2FD61DE /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
+		807EC7CED695C6AF65BFF31A /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		846DB57D5D91FA0FC5466BD6 /* TrackpadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadView.swift; sourceTree = "<group>"; };
 		890806947BB9E168011462D1 /* ConnectionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionManager.swift; sourceTree = "<group>"; };
 		8BCB58844A9B3745D2CD0D42 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		9D90DCF8D7AE3B6EAEF89DBC /* TrackpadServer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrackpadServer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A9CCE1427DE3737E6A9D8EB1 /* TrackpadRemote.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = TrackpadRemote.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		ADF3C34B1EC97BB56A75D09D /* InputPacket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputPacket.swift; sourceTree = "<group>"; };
+		C85EB9AFFCC2D9D1182E6E41 /* TrackpadIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadIntents.swift; sourceTree = "<group>"; };
 		CDAAAAF3104DE590AFF569FA /* EventInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventInjector.swift; sourceTree = "<group>"; };
+		EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		EEF6DDD6AC41522FBDC6217E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -83,10 +89,13 @@
 		6D877E5D449B6BD6647F560F /* iOS */ = {
 			isa = PBXGroup;
 			children = (
+				807EC7CED695C6AF65BFF31A /* AppShortcuts.xcstrings */,
 				890806947BB9E168011462D1 /* ConnectionManager.swift */,
 				EEF6DDD6AC41522FBDC6217E /* ContentView.swift */,
+				EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */,
 				2D69C600F1886E4FA0C130DD /* PadSettings.swift */,
 				8BCB58844A9B3745D2CD0D42 /* SettingsView.swift */,
+				C85EB9AFFCC2D9D1182E6E41 /* TrackpadIntents.swift */,
 				50EE9A835306792F44F6684C /* TrackpadRemoteApp.swift */,
 				846DB57D5D91FA0FC5466BD6 /* TrackpadView.swift */,
 			);
@@ -228,6 +237,7 @@
 			knownRegions = (
 				Base,
 				en,
+				ko,
 			);
 			mainGroup = BDE4B91006D0437552C8F53E;
 			minimizedProjectReferenceProxies = 1;
@@ -255,7 +265,9 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				40FEC58CF9B8F641F7BCE3B5 /* AppShortcuts.xcstrings in Resources */,
 				DF806B8DDD164D35126AC648 /* Assets-iOS.xcassets in Resources */,
+				EAEEF42FD269FEB76B4BD05A /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -285,6 +297,7 @@
 				75081F6138C6CA138BB44AA1 /* InputPacket.swift in Sources */,
 				639D2731EE1F95C4A7E96DC7 /* PadSettings.swift in Sources */,
 				DDA050D86129974C64B69C26 /* SettingsView.swift in Sources */,
+				72914DA188560468E050DDB3 /* TrackpadIntents.swift in Sources */,
 				AEAEA9CC106D071EA15DDB6D /* TrackpadRemoteApp.swift in Sources */,
 				ABAA47B0BD45DD3EC003D78F /* TrackpadView.swift in Sources */,
 			);

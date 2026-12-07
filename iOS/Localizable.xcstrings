@@ -1,0 +1,66 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Open Trackpad" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "트랙패드 열기"
+          }
+        }
+      }
+    },
+    "Opens the trackpad. It connects to your Mac by itself when only one Mac is nearby." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "트랙패드를 엽니다. 근처에 Mac이 하나뿐이면 알아서 연결해요."
+          }
+        }
+      }
+    },
+    "Get Mac App Link" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 앱 링크 받기"
+          }
+        }
+      }
+    },
+    "Gives the download page for TrackpadServer, the Mac app this trackpad needs." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 트랙패드에 필요한 Mac 앱 TrackpadServer를 받는 페이지를 줍니다."
+          }
+        }
+      }
+    },
+    "Get TrackpadServer for your Mac from this page." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 페이지에서 Mac용 TrackpadServer를 받을 수 있어요."
+          }
+        }
+      }
+    },
+    "Mac App Link" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 앱 링크"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
