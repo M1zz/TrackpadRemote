@@ -61,6 +61,64 @@ https://m1zz.github.io/TrackpadRemote/privacy/
 
 https://m1zz.github.io/TrackpadRemote/
 
+## English (en-US)
+
+### 이름
+
+NaePad: Trackpad for Mac
+
+### 부제
+
+Your iPhone moves the cursor
+
+### 프로모션 텍스트
+
+Set your iPhone on the desk and swipe. The cursor follows your fingertip. Click, scroll, zoom and open Mission Control with the gestures your hands already know.
+
+### 설명
+
+Your iPhone screen becomes a trackpad for your Mac.
+There is no IP address to type. It finds the Mac next to you and connects on its own.
+
+The gestures you already know
+Slide one finger to move the cursor and tap to click.
+Tap twice for a double click, or tap twice and hold to drag.
+Tap with two fingers to right-click, slide two fingers to scroll, and pinch to zoom in or out.
+Tap with three fingers to look up a word. Swipe with three or four fingers for Mission Control, App Exposé and switching Spaces.
+Pinch with four fingers to see your apps, or spread them to show the desktop.
+
+Feels like a real trackpad
+The pad is drawn to match the shape of your Mac's display, and the cursor never jumps when you lift a finger and put it back down.
+In Settings you can tune cursor acceleration, scroll direction, two-finger zoom, and three and four finger swipes to suit your hand.
+
+Great for
+Controlling a Mac hooked up to a big screen from the couch
+Walking around the room while you present
+Days when you left your trackpad behind or your mouse ran out of battery
+
+Your Mac needs a free app too
+Install TrackpadServer on your Mac to move the cursor. The guide inside the app lets you AirDrop the download link straight to your Mac.
+Keep Wi-Fi and Bluetooth on for both devices. The first time you connect, your Mac asks for Accessibility permission, which the cursor needs in order to move.
+
+Privacy
+Touch input travels only between your iPhone and your Mac. Nothing is collected or sent to a server.
+
+### 키워드
+
+wireless mouse,remote,control,macbook,touchpad,presentation,scroll,gesture,pointer,clicker,keynote
+
+### 지원 URL
+
+https://m1zz.github.io/TrackpadRemote/support/
+
+### 개인정보처리방침 URL
+
+https://m1zz.github.io/TrackpadRemote/privacy/
+
+### 마케팅 URL
+
+https://m1zz.github.io/TrackpadRemote/
+
 ## 심사 메모
 
 This iPhone app is the touch surface of a pair. It controls a Mac's cursor, so it needs its free companion Mac app, TrackpadServer, running on a Mac nearby. Without it the iPhone app stays on the "searching for Mac" screen, which is expected.
