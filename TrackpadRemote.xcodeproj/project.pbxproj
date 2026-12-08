@@ -18,6 +18,7 @@
 		98609648EA73766CF8D126D5 /* Assets-macOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3415F9AAFB2A8F435DE01BEF /* Assets-macOS.xcassets */; };
 		ABAA47B0BD45DD3EC003D78F /* TrackpadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846DB57D5D91FA0FC5466BD6 /* TrackpadView.swift */; };
 		AEAEA9CC106D071EA15DDB6D /* TrackpadRemoteApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50EE9A835306792F44F6684C /* TrackpadRemoteApp.swift */; };
+		B7E9CEFE0A05C66A5716D3F1 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3366A2820F7214AC3A428574 /* PrivacyInfo.xcprivacy */; };
 		D26AE7A4EE05B9CEB2E0F7D8 /* TrackpadServerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4859DCE736F35F9470B6D4C3 /* TrackpadServerApp.swift */; };
 		D30DDF9BB36A4C5F07DA9834 /* CompanionLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 007DF4A1A7B7950F18D8BAE2 /* CompanionLinks.swift */; };
 		DDA050D86129974C64B69C26 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCB58844A9B3745D2CD0D42 /* SettingsView.swift */; };
@@ -27,6 +28,7 @@
 		EAEEF42FD269FEB76B4BD05A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */; };
 		F19E566706273C5B88DFB217 /* ReviewDemoUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3E4D13E88CEE9D174359AF47 /* ReviewDemoUITests.swift */; };
 		F593EE0C2A3666787C57D8B6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEF6DDD6AC41522FBDC6217E /* ContentView.swift */; };
+		FB5329DFE3D60D0D95F60FC8 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = EB75B67C2CEE00F2C002965F /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -42,6 +44,7 @@
 /* Begin PBXFileReference section */
 		007DF4A1A7B7950F18D8BAE2 /* CompanionLinks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CompanionLinks.swift; sourceTree = "<group>"; };
 		2D69C600F1886E4FA0C130DD /* PadSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PadSettings.swift; sourceTree = "<group>"; };
+		3366A2820F7214AC3A428574 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3415F9AAFB2A8F435DE01BEF /* Assets-macOS.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets-macOS.xcassets"; sourceTree = "<group>"; };
 		3E4D13E88CEE9D174359AF47 /* ReviewDemoUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewDemoUITests.swift; sourceTree = "<group>"; };
 		4028D9C8E12D10D29398615D /* TrackpadRemoteUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TrackpadRemoteUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -60,6 +63,7 @@
 		ADF3C34B1EC97BB56A75D09D /* InputPacket.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputPacket.swift; sourceTree = "<group>"; };
 		C85EB9AFFCC2D9D1182E6E41 /* TrackpadIntents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadIntents.swift; sourceTree = "<group>"; };
 		CDAAAAF3104DE590AFF569FA /* EventInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventInjector.swift; sourceTree = "<group>"; };
+		EB75B67C2CEE00F2C002965F /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		EEF6DDD6AC41522FBDC6217E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -82,6 +86,7 @@
 				CDAAAAF3104DE590AFF569FA /* EventInjector.swift */,
 				675E954C434223DF36E62BDC /* ServerManager.swift */,
 				4859DCE736F35F9470B6D4C3 /* TrackpadServerApp.swift */,
+				3366A2820F7214AC3A428574 /* PrivacyInfo.xcprivacy */,
 			);
 			path = macOS;
 			sourceTree = "<group>";
@@ -98,6 +103,7 @@
 				C85EB9AFFCC2D9D1182E6E41 /* TrackpadIntents.swift */,
 				50EE9A835306792F44F6684C /* TrackpadRemoteApp.swift */,
 				846DB57D5D91FA0FC5466BD6 /* TrackpadView.swift */,
+				EB75B67C2CEE00F2C002965F /* PrivacyInfo.xcprivacy */,
 			);
 			path = iOS;
 			sourceTree = "<group>";
@@ -164,8 +170,6 @@
 				D65819782DDC9A160FD6BE17 /* PBXTargetDependency */,
 			);
 			name = TrackpadRemoteUITests;
-			packageProductDependencies = (
-			);
 			productName = TrackpadRemoteUITests;
 			productReference = 4028D9C8E12D10D29398615D /* TrackpadRemoteUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -182,8 +186,6 @@
 			dependencies = (
 			);
 			name = TrackpadServer;
-			packageProductDependencies = (
-			);
 			productName = TrackpadServer;
 			productReference = 9D90DCF8D7AE3B6EAEF89DBC /* TrackpadServer.app */;
 			productType = "com.apple.product-type.application";
@@ -200,8 +202,6 @@
 			dependencies = (
 			);
 			name = TrackpadRemote;
-			packageProductDependencies = (
-			);
 			productName = TrackpadRemote;
 			productReference = A9CCE1427DE3737E6A9D8EB1 /* TrackpadRemote.app */;
 			productType = "com.apple.product-type.application";
@@ -242,6 +242,7 @@
 			mainGroup = BDE4B91006D0437552C8F53E;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
+			productRefGroup = 098FF1EB6EA2704F6AA2A7A9 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
@@ -258,6 +259,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				98609648EA73766CF8D126D5 /* Assets-macOS.xcassets in Resources */,
+				B7E9CEFE0A05C66A5716D3F1 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -268,6 +270,7 @@
 				40FEC58CF9B8F641F7BCE3B5 /* AppShortcuts.xcstrings in Resources */,
 				DF806B8DDD164D35126AC648 /* Assets-iOS.xcassets in Resources */,
 				EAEEF42FD269FEB76B4BD05A /* Localizable.xcstrings in Resources */,
+				FB5329DFE3D60D0D95F60FC8 /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
