@@ -43,7 +43,7 @@ IP 주소를 입력할 필요 없이, 같은 자리에 있는 맥을 스스로 �
 두 기기 모두 와이파이와 블루투스를 켜 두면 됩니다. 처음 연결할 때 맥이 손쉬운 사용 권한을 물어보며, 허용해야 커서가 움직입니다.
 
 개인정보
-터치 입력은 내 아이폰과 맥 사이에서만 오가며, 어떤 정보도 수집하거나 서버로 보내지 않습니다.
+터치 입력은 내 아이폰과 맥 사이에서만 오가고 어디에도 저장되지 않습니다. 계정과 광고가 없고, 앱을 고치는 데 쓰는 익명 사용 통계와 오류 진단만 개발자에게 보냅니다.
 
 ### 키워드
 
@@ -130,11 +130,11 @@ How to test:
 4. On first connection macOS asks for Accessibility permission for TrackpadServer (System Settings > Privacy & Security > Accessibility). This is required for the cursor to move.
 5. Hold the iPhone in landscape. One finger moves the cursor, tap clicks, two fingers scroll, two-finger tap right-clicks.
 
-The Mac app is distributed outside the Mac App Store because posting pointer events to other apps requires the Accessibility API, which does not work with the App Sandbox. No account, login or in-app purchase. No data leaves the two devices.
+The Mac app is distributed outside the Mac App Store because posting pointer events to other apps requires the Accessibility API, which does not work with the App Sandbox. No account, login or in-app purchase. Touch input never leaves the two devices.
 
 Purpose and audience: the app turns an iPhone into a wireless trackpad for a Mac. It is for Mac users who have no trackpad at hand, who control a Mac connected to a TV or projector from the couch or while presenting, or whose mouse battery has run out. It gives them the same gestures as a Magic Trackpad (click, right-click, drag, scroll, pinch zoom, Mission Control, App Expose, Spaces) without buying extra hardware.
 
-External services: none. The two devices talk directly over Apple's MultipeerConnectivity framework on the local network (Wi-Fi or peer-to-peer Bluetooth). There is no server, analytics, advertising, authentication, payment or AI service.
+External services: the two devices talk directly over Apple's MultipeerConnectivity framework on the local network (Wi-Fi or peer-to-peer Bluetooth). The iPhone app also sends anonymous usage counts, crash diagnostics and feedback the user chooses to send to the developer through Apple iCloud (CloudKit); touch input is never included. There is no third-party analytics, advertising, authentication, payment or AI service.
 
 Regional differences: none. The app works the same in every region.
 
