@@ -65,11 +65,11 @@ https://m1zz.github.io/TrackpadRemote/
 
 ### 이름
 
-NaePad: Trackpad for Mac
+NaePad: Wireless Touchpad
 
 ### 부제
 
-Use your iPhone as a mouse
+Your phone moves the cursor
 
 ### 프로모션 텍스트
 
@@ -105,7 +105,7 @@ Your touches travel only between your iPhone and your Mac and are never stored. 
 
 ### 키워드
 
-remote,control,touchpad,wireless,presentation,clicker,pointer,scroll,gesture,macbook,airmouse,laptop
+remote,control,mouse,presentation,clicker,pointer,scroll,gesture,airmouse,laptop,desktop,computer
 
 ### 지원 URL
 
