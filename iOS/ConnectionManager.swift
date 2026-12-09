@@ -7,6 +7,7 @@
 //
 
 import Foundation
+import LeeoKit
 import MultipeerConnectivity
 import UIKit
 
@@ -129,6 +130,8 @@ extension ConnectionManager: MCSessionDelegate {
                 self.state = .connected(peerID.displayName)
                 self.browser.stopBrowsingForPeers()
                 UIImpactFeedbackGenerator(style: .medium).impactOccurred()
+                // Mac 에 이어졌다 — 이 앱이 할 일을 해낸 순간. 리뷰를 물어도 되는 때의 근거 (LeeoKit)
+                LeeoEngagement.shared.registerSignificantEvent()
 
             case .connecting:
                 guard peerID == self.boundPeer else { return }

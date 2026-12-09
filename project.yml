@@ -26,6 +26,11 @@ settings:
     CODE_SIGN_STYLE: Automatic
     SWIFT_EMIT_LOC_STRINGS: YES
 
+packages:
+  LeeoKit:
+    url: https://github.com/M1zz/LeeoKit.git
+    from: 3.69.0
+
 targets:
   TrackpadRemote:
     type: application
@@ -34,6 +39,8 @@ targets:
       - path: iOS
       - path: Shared
       - path: Resources/Assets-iOS.xcassets
+    dependencies:
+      - package: LeeoKit
     info:
       path: Resources/TrackpadRemote-Info.plist
       properties:
@@ -64,6 +71,8 @@ targets:
         ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
         GENERATE_INFOPLIST_FILE: NO
         ENABLE_PREVIEWS: YES
+        # 의견 · 사용 통계 · 크래시 진단이 쓰는 피드백 허브 CloudKit 컨테이너 (LeeoKit)
+        CODE_SIGN_ENTITLEMENTS: Resources/TrackpadRemote.entitlements
     scheme:
       testTargets:
         - TrackpadRemoteUITests

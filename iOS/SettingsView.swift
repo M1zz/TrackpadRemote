@@ -3,6 +3,7 @@
 //  TrackpadRemote (iOS)
 //
 
+import LeeoKit
 import SwiftUI
 
 struct SettingsView: View {
@@ -84,6 +85,13 @@ struct SettingsView: View {
                 } footer: {
                     Text("Mac마다 TrackpadServer가 설치되어 있어야 연결됩니다. "
                          + "AirDrop으로 보내면 Mac의 브라우저에서 바로 열립니다.")
+                }
+
+                Section {
+                    // 의견 보내기 · 리뷰 남기기 · 개인정보 처리방침 · 지원 페이지 · Siri와 단축어 · 버전. 전부 LeeoKit 이 준다.
+                    LeeoSupportSection<TrackpadRemoteSpec>()
+                } header: {
+                    Text("지원")
                 }
 
                 Section {
