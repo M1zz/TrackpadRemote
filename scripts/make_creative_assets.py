@@ -35,6 +35,7 @@ SPEC = {
 # 눈썹글은 그 나라 검색어다.
 SEARCH = {
     "ko": ("무선 트랙패드", "iPhone을<br>Mac의 트랙패드로", "책상 위에 내려놓고 쓸면 커서가 따라옵니다"),
+    "en-US": ("Wireless trackpad", "Your iPhone<br>as a trackpad", "Swipe on the desk and the cursor follows"),
 }
 
 # 헤더는 처음 온 사람에게 **한 가지 약속**만 한다(Apple: 단일한 생각, 빽빽하지 않게).
@@ -42,6 +43,7 @@ SEARCH = {
 # ⚠️ 기계번역하지 않는다. 각 언어에서 짧게 읽히는 말로 따로 쓴다. 높임은 그 언어 스크린샷과 맞춘다.
 HEADER = {
     "ko": ("내패드", "손끝으로 Mac을<br>움직이세요"),
+    "en-US": ("NaePad", "Move your Mac<br>with a fingertip"),
 }
 
 # ⚠️ 바탕 · 글자색은 기존 스크린샷(make_marketing_screenshots.py)과 같다. 다르면 페이지에서

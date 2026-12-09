@@ -69,7 +69,7 @@ NaePad: Trackpad for Mac
 
 ### 부제
 
-Your iPhone moves the cursor
+Use your iPhone as a mouse
 
 ### 프로모션 텍스트
 
@@ -101,23 +101,23 @@ Install TrackpadServer on your Mac to move the cursor. The guide inside the app 
 Keep Wi-Fi and Bluetooth on for both devices. The first time you connect, your Mac asks for Accessibility permission, which the cursor needs in order to move.
 
 Privacy
-Touch input travels only between your iPhone and your Mac. Nothing is collected or sent to a server.
+Your touches travel only between your iPhone and your Mac and are never stored. The iPhone app sends the developer anonymous usage counts and crash reports through Apple's iCloud, plus any feedback you choose to send. No account, no ads, no tracking.
 
 ### 키워드
 
-wireless mouse,remote,control,macbook,touchpad,presentation,scroll,gesture,pointer,clicker,keynote
+remote,control,touchpad,wireless,presentation,clicker,pointer,scroll,gesture,macbook,airmouse,laptop
 
 ### 지원 URL
 
-https://m1zz.github.io/TrackpadRemote/support/
+https://m1zz.github.io/TrackpadRemote/en/support/
 
 ### 개인정보처리방침 URL
 
-https://m1zz.github.io/TrackpadRemote/privacy/
+https://m1zz.github.io/TrackpadRemote/en/privacy/
 
 ### 마케팅 URL
 
-https://m1zz.github.io/TrackpadRemote/
+https://m1zz.github.io/TrackpadRemote/en/
 
 ## 심사 메모
 

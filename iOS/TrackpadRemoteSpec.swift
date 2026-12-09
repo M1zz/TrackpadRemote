@@ -20,9 +20,14 @@ enum TrackpadRemoteSpec: LeeoAppSpec {
         appIdentifier: "com.leeo.TrackpadRemote"
     )
 
+    /// 앱이 한국어로 떠 있으면 한국어 페이지, 아니면 영어 페이지(docs/en/, 스토어 en-US 와 같은 주소).
+    private static let pages = Bundle.main.preferredLocalizations.first == "ko"
+        ? "https://m1zz.github.io/TrackpadRemote/"
+        : "https://m1zz.github.io/TrackpadRemote/en/"
+
     static let legal = LeeoLegalConfig(
-        privacyURL: URL(string: "https://m1zz.github.io/TrackpadRemote/privacy/")!,
-        supportURL: URL(string: "https://m1zz.github.io/TrackpadRemote/support/")!,
+        privacyURL: URL(string: pages + "privacy/")!,
+        supportURL: URL(string: pages + "support/")!,
         createsAccounts: false
     )
 

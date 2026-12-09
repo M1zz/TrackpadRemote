@@ -8,6 +8,12 @@ Siri로 트랙패드를 바로 열 수 있어요
 Siri에게 Mac 앱 링크를 받을 수 있어요
 연결 중 앱이 꺼지던 문제를 고쳤어요
 
+### 앱스토어 (en-US)
+
+Open the trackpad right away with Siri
+Ask Siri for the Mac app download link
+Fixed a crash that could happen while connecting
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)

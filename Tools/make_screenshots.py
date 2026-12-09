@@ -4,6 +4,9 @@
     python3 Tools/make_screenshots.py capture   # 1. real iOS screens from the simulator
     python3 Tools/make_screenshots.py           # 2. compose -> docs/screenshots/marketing/ko, docs/screenshots/macOS
 
+    python3 Tools/make_screenshots.py capture en-US   # the same in another store language
+    python3 Tools/make_screenshots.py ios en-US       # -> docs/screenshots/marketing/en-US
+
 The iOS pages frame genuine captures of the app. The Debug build stages each
 screen from a launch argument (`-screenshotState`, `-screenshotSettings`), so no
 Mac has to be on the network. Captures land in docs/screenshots/raw/ko and are
@@ -32,14 +35,21 @@ from make_app_icons import BLUE_BOTTOM, BLUE_TOP, cursor_polygon, linear_gradien
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "docs", "screenshots")
 # DeployBar uploads docs/screenshots/marketing/<locale>/ as the store page.
-CAPTURES = os.path.join(OUT, "raw", "ko")
+# Store locale -> launch arguments that put the app in that language (the
+# simulator's own language is left alone).
+LANGS = {
+    "ko": ["-AppleLanguages", "(ko)", "-AppleLocale", "ko_KR"],
+    "en-US": ["-AppleLanguages", "(en)", "-AppleLocale", "en_US"],
+}
+LANG = "ko"
+CAPTURES = os.path.join(OUT, "raw", LANG)
 
 # App Store Connect sizes.
 IOS_SIZE = (1242, 2688)     # 6.5" iPhone, portrait
 IOS_DEVICE_TOP = 700        # same spot on every page, so they flip past cleanly
 MAC_SIZE = (2880, 1800)     # 16:10 Retina
 
-SIM_DEVICE = "iPhone 17 Pro Max"
+SIM_DEVICE = "iPhone 18 Pro Max"
 CAPTURE_STATES = {
     "connected": ["-screenshotState", "connected"],
     "searching": ["-screenshotState", "searching"],
@@ -103,7 +113,7 @@ def capture():
         # Relaunch per state: the stage is read once, at launch.
         subprocess.run(["xcrun", "simctl", "terminate", udid, bundle_id],
                        stderr=subprocess.DEVNULL)
-        run(["xcrun", "simctl", "launch", udid, bundle_id, *args])
+        run(["xcrun", "simctl", "launch", udid, bundle_id, *args, *LANGS[LANG]])
         time.sleep(4)   # launch + sheet animation
         path = os.path.join(CAPTURES, f"{name}.png")
         run(["xcrun", "simctl", "io", udid, "screenshot", path], stderr=subprocess.DEVNULL)
@@ -425,10 +435,31 @@ IOS_PAGES = [
 ]
 
 
+# Captions per store language, by page file. Written for each language, not translated.
+IOS_CAPTIONS = {
+    "en-US": {
+        "01-trackpad": ("Your iPhone,\nnow a Mac trackpad",
+                        "Set it on the desk and swipe.\nThe cursor follows your fingertip."),
+        "02-click": ("Tap to click.\nTwo fingers to right-click.",
+                     "Double-tap to double-click,\ndouble-tap and hold to drag"),
+        "03-scroll-zoom": ("Scroll and zoom\nwith two fingers",
+                           "Natural scrolling,\nplus pinch to zoom in and out"),
+        "04-three-finger": ("Mission Control\nwith three fingers",
+                            "Up for Mission Control, down for App Exposé,\nleft and right to switch Spaces"),
+        "05-auto-connect": ("Connects on its own,\nno IP address",
+                            "Keep TrackpadServer running on your Mac\nand your iPhone finds it right away"),
+        "06-settings": ("Tuned to\nyour hand",
+                        "Pointer speed and acceleration,\nscroll direction, gesture sensitivity"),
+    },
+}
+
+
 def compose_ios():
-    out_dir = os.path.join(OUT, "marketing", "ko")
+    out_dir = os.path.join(OUT, "marketing", LANG)
     os.makedirs(out_dir, exist_ok=True)
     for page in IOS_PAGES:
+        if LANG in IOS_CAPTIONS:
+            page = dict(page, **dict(zip(("title", "subtitle"), IOS_CAPTIONS[LANG][page["file"]])))
         canvas = backdrop(IOS_SIZE)
         caption(canvas, page["title"], page["subtitle"], top=170, title_px=100, sub_px=48)
         # The app is landscape-only but the page is portrait, so the phone stands
@@ -709,12 +740,18 @@ def save(canvas, out_dir, name):
 
 
 def main():
-    if sys.argv[1:] == ["capture"]:
+    global LANG, CAPTURES
+    args = sys.argv[1:]
+    for lang in LANGS:
+        if lang in args:
+            LANG, CAPTURES = lang, os.path.join(OUT, "raw", lang)
+            args.remove(lang)
+    if args == ["capture"]:
         capture()
         return
     if not os.path.exists(os.path.join(CAPTURES, "connected.png")):
         sys.exit("no captures yet — run `python3 Tools/make_screenshots.py capture` first")
-    only = sys.argv[1:]
+    only = args
     if not only or "ios" in only:
         compose_ios()
     if not only or "mac" in only:

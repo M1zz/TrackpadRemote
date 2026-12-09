@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackpadRemote</title>
+<meta name="description" content="Turn your iPhone into a wireless trackpad for your Mac. An iPhone app and a Mac app work together.">
+<link rel="icon" href="../icon-ios.png">
+<link rel="apple-touch-icon" href="../icon-ios.png">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/TrackpadRemote/">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/TrackpadRemote/en/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/TrackpadRemote/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="./"><img src="../icon-ios.png" alt="">TrackpadRemote</a>
+  <a href="./" aria-current="page">Download</a>
+  <a href="support/">Support</a>
+  <a href="privacy/">Privacy Policy</a>
+  <a href="../" hreflang="ko" lang="ko">한국어</a>
+</nav>
+<main>
+  <header class="hero">
+    <img src="../icon-ios.png" alt="">
+    <h1>Your iPhone, now a Mac trackpad</h1>
+    <p class="lead">Set your iPhone on the desk and swipe. The cursor follows your fingertip.</p>
+    <span class="pair">You need two apps: the iPhone app and the Mac app</span>
+  </header>
+
+  <div class="apps">
+    <article class="app" id="ios">
+      <span class="here-tag">For this device</span>
+      <div class="app-head">
+        <img class="rounded" src="../icon-ios.png" alt="">
+        <div>
+          <h2>TrackpadRemote</h2>
+          <p class="platform">iPhone · iOS 17 or later</p>
+        </div>
+      </div>
+      <p>The trackpad half. It reads your touches and sends them to your Mac.</p>
+      <ul>
+        <li>Click, scroll, pinch to zoom, three- and four-finger gestures</li>
+        <li>Finds the Mac next to you on its own, no IP address to type</li>
+      </ul>
+      <a class="button" id="ios-link" href="#">Download on the App Store</a>
+    </article>
+
+    <article class="app" id="mac">
+      <span class="here-tag">For this device</span>
+      <div class="app-head">
+        <img src="../icon-mac.png" alt="">
+        <div>
+          <h2>TrackpadServer</h2>
+          <p class="platform">Mac · macOS 14 or later</p>
+        </div>
+      </div>
+      <p>The half that moves the cursor. It waits for your iPhone in the menu bar.</p>
+      <ul>
+        <li>Lives in the menu bar only, with no Dock icon</li>
+        <li>Moving the cursor needs the Accessibility permission, so it is distributed here rather than on the Mac App Store</li>
+      </ul>
+      <a class="button" id="mac-link" href="#">Download for Mac</a>
+    </article>
+  </div>
+
+  <section class="panel steps">
+    <h3>How to connect</h3>
+    <ol>
+      <li>Open <strong>TrackpadServer</strong> on your Mac. An icon appears in the menu bar.</li>
+      <li>Open <strong>TrackpadRemote</strong> on your iPhone and allow Local Network access.</li>
+      <li>With Wi‑Fi and Bluetooth on for both devices, they connect on their own.</li>
+      <li>The first time they connect, your Mac asks for Accessibility permission. Allow it so the cursor can move.</li>
+    </ol>
+    <p>Having trouble? See the <a href="support/">support page</a>.</p>
+  </section>
+
+  <footer>
+    <span><a href="support/">Support</a></span><span><a href="privacy/">Privacy Policy</a></span><span><a href="https://github.com/M1zz/TrackpadRemote">GitHub</a></span>
+  </footer>
+</main>
+
+<script>
+  // Keep in step with ../index.html.
+  const APP_STORE_URL = "";   // e.g. "https://apps.apple.com/app/id0000000000"
+  const MAC_DOWNLOAD_URL = "https://github.com/M1zz/TrackpadRemote/releases/latest/download/TrackpadServer.zip";
+
+  const iosLink = document.getElementById("ios-link");
+  if (APP_STORE_URL) {
+    iosLink.href = APP_STORE_URL;
+  } else {
+    iosLink.textContent = "Coming soon to the App Store";
+    iosLink.setAttribute("aria-disabled", "true");
+    iosLink.removeAttribute("href");
+  }
+  document.getElementById("mac-link").href = MAC_DOWNLOAD_URL;
+
+  // The card for the device in hand goes first.
+  const ua = navigator.userAgent;
+  const here = /iPhone|iPod/.test(ua) ? "ios"
+             : (/Macintosh/.test(ua) && navigator.maxTouchPoints < 2) ? "mac"
+             : null;
+  if (here) {
+    const card = document.getElementById(here);
+    card.classList.add("here");
+    card.style.order = "-1";
+  }
+</script>
+</body>
+</html>

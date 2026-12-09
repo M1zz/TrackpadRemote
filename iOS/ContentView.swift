@@ -55,7 +55,7 @@ struct ContentView: View {
                         .font(.footnote)
                 }
                 .foregroundStyle(.secondary)
-                .accessibilityLabel("설정")
+                .accessibilityLabel("Settings")
 
                 Button("Disconnect") { connection.disconnect() }
                     .font(.footnote)
@@ -90,7 +90,7 @@ struct ContentView: View {
         VStack(spacing: 3) {
             Image(systemName: "chevron.up")
                 .font(.system(size: 9, weight: .bold))
-            Text("TOP")
+            Text(verbatim: "TOP")
                 .font(.system(size: 10, weight: .semibold))
                 .kerning(2.5)
         }
@@ -138,7 +138,7 @@ struct ContentView: View {
                     Button {
                         isShowingSettings = true
                     } label: {
-                        Label("설정", systemImage: "slider.horizontal.3")
+                        Label("Settings", systemImage: "slider.horizontal.3")
                             .font(.footnote)
                     }
                     .foregroundStyle(.secondary)
@@ -154,11 +154,10 @@ struct ContentView: View {
     /// onto that Mac — AirDrop from the share sheet opens it in the Mac's browser.
     private var companionCard: some View {
         VStack(spacing: 10) {
-            Label("Mac에도 앱이 필요해요", systemImage: "laptopcomputer.and.iphone")
+            Label("Your Mac needs an app too", systemImage: "laptopcomputer.and.iphone")
                 .font(.subheadline.weight(.semibold))
 
-            Text("이 앱은 Mac용 TrackpadServer와 함께 동작합니다.\n"
-                 + "Mac에서 실행해 두고, 두 기기 모두 Wi-Fi와 Bluetooth를 켜 주세요.")
+            Text("This app works with TrackpadServer on your Mac.\nKeep it running there, and turn on Wi-Fi and Bluetooth on both devices.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
@@ -166,8 +165,8 @@ struct ContentView: View {
             // No `message:` — AirDrop turns attached text into a note on the Mac
             // instead of opening the link.
             ShareLink(item: CompanionLinks.downloadPage,
-                      subject: Text("TrackpadServer for Mac")) {
-                Label("Mac으로 다운로드 링크 보내기", systemImage: "square.and.arrow.up")
+                      subject: Text(verbatim: "TrackpadServer for Mac")) {
+                Label("Send Download Link to Mac", systemImage: "square.and.arrow.up")
                     .font(.footnote.weight(.semibold))
             }
             .buttonStyle(.borderedProminent)
@@ -178,7 +177,7 @@ struct ContentView: View {
         .clipShape(RoundedRectangle(cornerRadius: 12))
     }
 
-    private func statusView(icon: String, title: String, spinning: Bool) -> some View {
+    private func statusView(icon: String, title: LocalizedStringKey, spinning: Bool) -> some View {
         VStack(spacing: 16) {
             if spinning {
                 ProgressView().controlSize(.large)

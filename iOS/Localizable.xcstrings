@@ -60,6 +60,336 @@
           }
         }
       }
+    },
+    "Settings" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정"
+          }
+        }
+      }
+    },
+    "Your Mac needs an app too" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac에도 앱이 필요해요"
+          }
+        }
+      }
+    },
+    "This app works with TrackpadServer on your Mac.\nKeep it running there, and turn on Wi-Fi and Bluetooth on both devices." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 앱은 Mac용 TrackpadServer와 함께 동작합니다.\nMac에서 실행해 두고, 두 기기 모두 Wi-Fi와 Bluetooth를 켜 주세요."
+          }
+        }
+      }
+    },
+    "Send Download Link to Mac" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac으로 다운로드 링크 보내기"
+          }
+        }
+      }
+    },
+    "Connecting to %@…" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@에 연결하는 중…"
+          }
+        }
+      }
+    },
+    "Looking for your Mac…" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac을 찾는 중…"
+          }
+        }
+      }
+    },
+    "Disconnect" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연결 끊기"
+          }
+        }
+      }
+    },
+    "Speed" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "속도"
+          }
+        }
+      }
+    },
+    "Slower" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "느리게"
+          }
+        }
+      }
+    },
+    "Faster" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "빠르게"
+          }
+        }
+      }
+    },
+    "Acceleration" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가속"
+          }
+        }
+      }
+    },
+    "Pointer" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포인터"
+          }
+        }
+      }
+    },
+    "With acceleration off, the pointer moves at the same rate whether you glide slowly or flick fast. Aiming gets more predictable, but crossing the screen takes several swipes." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가속을 끄면 천천히 움직이든 빠르게 튕기든 같은 비율로 이동합니다. 조준은 예측하기 쉬워지지만 화면을 가로지르려면 여러 번 쓸어야 합니다."
+          }
+        }
+      }
+    },
+    "Natural Scrolling" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자연스러운 방향"
+          }
+        }
+      }
+    },
+    "Scrolling" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "스크롤"
+          }
+        }
+      }
+    },
+    "With natural scrolling, content follows your finger. Turn it off and content moves the opposite way." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자연스러운 방향에서는 내용이 손가락을 따라옵니다. 끄면 손가락과 반대로 움직입니다."
+          }
+        }
+      }
+    },
+    "Pinch to Zoom" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핀치로 확대/축소"
+          }
+        }
+      }
+    },
+    "Sensitivity" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "민감도"
+          }
+        }
+      }
+    },
+    "Less" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "둔하게"
+          }
+        }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "예민하게"
+          }
+        }
+      }
+    },
+    "Two-Finger Zoom" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 손가락 확대"
+          }
+        }
+      }
+    },
+    "When off, two fingers always scroll. Zoom is sent as the ⌘= and ⌘- shortcuts, so it moves in steps rather than smoothly." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끄면 두 손가락은 항상 스크롤로만 동작합니다. 확대는 ⌘=/⌘- 단축키로 전달되므로 연속이 아니라 단계적입니다."
+          }
+        }
+      }
+    },
+    "Swipe Gestures" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "스와이프 사용"
+          }
+        }
+      }
+    },
+    "Longer" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "길게"
+          }
+        }
+      }
+    },
+    "Shorter" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "짧게"
+          }
+        }
+      }
+    },
+    "Three- and Four-Finger Swipes" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세·네 손가락 스와이프"
+          }
+        }
+      }
+    },
+    "Up: Mission Control · Down: App Exposé · Left and right: switch Spaces. They won't work if you changed or turned off these shortcuts (⌃↑ ⌃↓ ⌃← ⌃→) on your Mac." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위: Mission Control · 아래: App Exposé · 좌우: 스페이스 이동. Mac에서 해당 단축키(⌃↑ ⌃↓ ⌃← ⌃→)를 바꾸거나 껐다면 동작하지 않습니다."
+          }
+        }
+      }
+    },
+    "Send Mac App Download Link" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 앱 다운로드 링크 보내기"
+          }
+        }
+      }
+    },
+    "Mac App" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 앱"
+          }
+        }
+      }
+    },
+    "Each Mac needs TrackpadServer installed to connect. Send the link with AirDrop and it opens right in the Mac's browser." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac마다 TrackpadServer가 설치되어 있어야 연결됩니다. AirDrop으로 보내면 Mac의 브라우저에서 바로 열립니다."
+          }
+        }
+      }
+    },
+    "Support" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지원"
+          }
+        }
+      }
+    },
+    "Reset to Defaults" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "기본값으로 되돌리기"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

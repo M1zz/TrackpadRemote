@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackpadRemote Privacy Policy</title>
+<meta name="description" content="Privacy policy for TrackpadRemote (iPhone) and TrackpadServer (Mac).">
+<link rel="icon" href="../../icon-ios.png">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/TrackpadRemote/privacy/">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/TrackpadRemote/en/privacy/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/TrackpadRemote/privacy/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="../"><img src="../../icon-ios.png" alt="">TrackpadRemote</a>
+  <a href="../">Download</a>
+  <a href="../support/">Support</a>
+  <a href="./" aria-current="page">Privacy Policy</a>
+  <a href="../../privacy/" hreflang="ko" lang="ko">한국어</a>
+</nav>
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="meta">Effective December 9, 2026 · Applies to TrackpadRemote (iPhone, shown on the App Store as NaePad) and TrackpadServer (Mac)</p>
+
+  <section class="panel">
+    <h2>Summary</h2>
+    <p><strong>TrackpadRemote doesn't collect anything that identifies you, and it doesn't track you.</strong>
+      There is no account, and no advertising or tracking tools. Your iPhone and Mac talk to each other directly, and your trackpad input is never stored anywhere.
+      The iPhone app sends the developer only anonymous usage counts and crash diagnostics needed to improve the app, plus any feedback you choose to send (section 4).</p>
+  </section>
+
+  <section class="panel">
+    <h2>1. What the two devices exchange</h2>
+    <p>The two apps connect directly to each other over your local network (Wi‑Fi) or Bluetooth using Apple's MultipeerConnectivity,
+      and the connection is encrypted. Nothing passes through the internet or a third-party server.</p>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Direction</th><th>What</th><th>Why</th></tr>
+        <tr><td>iPhone → Mac</td><td>How far your fingers moved, and the kind of gesture (click, scroll, zoom, swipe)</td><td>To move the Mac's cursor and perform gestures</td></tr>
+        <tr><td>Mac → iPhone</td><td>The width and height of the Mac's screen</td><td>To shape the trackpad area like your screen</td></tr>
+        <tr><td>Both ways</td><td>Device names (for example "Jane's iPhone", "MacBook Pro")</td><td>To list nearby devices and show the connection status</td></tr>
+      </table>
+    </div>
+    <p>This information is used live while connected and is never stored. Screen contents, files and anything you type are never exchanged.</p>
+  </section>
+
+  <section class="panel">
+    <h2>2. Permissions we ask for</h2>
+    <ul>
+      <li><strong>Local Network</strong> (iPhone, Mac) — to find and connect to the other device nearby.</li>
+      <li><strong>Accessibility</strong> (Mac) — to turn the gestures from your iPhone into cursor movement, clicks, scrolling and keyboard shortcut events.
+        TrackpadServer only <em>sends</em> events with this permission. It never reads your screen or your keystrokes.</li>
+    </ul>
+    <p>You can turn these permissions off at any time in your iPhone's and Mac's settings. Only the feature that needs them stops working.</p>
+  </section>
+
+  <section class="panel">
+    <h2>3. What stays on your devices</h2>
+    <ul>
+      <li><strong>iPhone</strong> — your trackpad settings, such as pointer speed and scroll direction.</li>
+      <li><strong>Mac</strong> — whether an iPhone has ever connected (used to decide whether to show the first-run guide).</li>
+      <li><strong>Mac system log</strong> — to help diagnose problems, connected device names and events such as connections and clicks are written to the macOS unified log.
+        This log stays on your Mac and the app never sends it anywhere.</li>
+    </ul>
+    <p>All of this stays on the device it belongs to. Deleting the app deletes its settings too.</p>
+  </section>
+
+  <section class="panel">
+    <h2>4. What the developer receives (iPhone app)</h2>
+    <p>The following reaches the developer through Apple's iCloud (CloudKit) public database. It never includes your name, Apple ID, a device identifier or your location.</p>
+    <ul>
+      <li><strong>Anonymous usage counts</strong> — the days you opened the app, the names and counts of key actions such as connecting, the app and iOS versions,
+        and a random number that changes if you reinstall the app. Used only to see how many people use the app and which versions have problems.</li>
+      <li><strong>Crash diagnostics</strong> — the diagnostic report iOS creates when the app freezes or quits unexpectedly (code location, app and iOS versions, device model).</li>
+      <li><strong>Feedback</strong> — what you send yourself from Settings › Support. Your name and email go with it only if you enter them because you'd like a reply.</li>
+    </ul>
+    <p>Your trackpad input, device names and Mac screen information are never sent. Your settings may be backed up to your own iCloud, which the developer cannot see.</p>
+  </section>
+
+  <section class="panel">
+    <h2>5. This website</h2>
+    <p>The download, support and privacy pages are hosted on GitHub Pages. When you open a page, GitHub may process access records such as your IP address
+      under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.
+      This site uses no cookies or analytics scripts. The Mac app is downloaded from GitHub Releases and the iPhone app from the App Store.</p>
+  </section>
+
+  <section class="panel">
+    <h2>6. Children's privacy</h2>
+    <p>The apps don't collect information that identifies anyone, so they don't collect children's personal information either.</p>
+  </section>
+
+  <section class="panel">
+    <h2>7. Changes</h2>
+    <p>If this policy changes, we'll update this page and the effective date above. If a change means the app collects more information, we'll announce it on this page and in the app's update notes before it takes effect.</p>
+  </section>
+
+  <section class="panel">
+    <h2>8. Contact</h2>
+    <p>For privacy questions, open an issue on <a href="https://github.com/M1zz/TrackpadRemote/issues">GitHub Issues</a>.</p>
+  </section>
+
+  <footer>
+    <span><a href="../">Download</a></span><span><a href="../support/">Support</a></span>
+  </footer>
+</main>
+</body>
+</html>

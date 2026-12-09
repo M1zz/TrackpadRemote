@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrackpadRemote Support</title>
+<meta name="description" content="Installing TrackpadRemote, connecting, fixing permission problems, and how to reach us.">
+<link rel="icon" href="../../icon-ios.png">
+<link rel="alternate" hreflang="ko" href="https://m1zz.github.io/TrackpadRemote/support/">
+<link rel="alternate" hreflang="en" href="https://m1zz.github.io/TrackpadRemote/en/support/">
+<link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/TrackpadRemote/support/">
+<link rel="stylesheet" href="../../style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="brand" href="../"><img src="../../icon-ios.png" alt="">TrackpadRemote</a>
+  <a href="../">Download</a>
+  <a href="./" aria-current="page">Support</a>
+  <a href="../privacy/">Privacy Policy</a>
+  <a href="../../support/" hreflang="ko" lang="ko">한국어</a>
+</nav>
+<main class="doc">
+  <h1>Support</h1>
+  <p class="meta">If your devices won't connect or the cursor doesn't move, start here.</p>
+
+  <section class="panel">
+    <h2>What you need</h2>
+    <div class="table-wrap">
+      <table>
+        <tr><th>Device</th><th>App</th><th>Requirements</th></tr>
+        <tr><td>iPhone</td><td>TrackpadRemote</td><td>iOS 17 or later</td></tr>
+        <tr><td>Mac</td><td>TrackpadServer</td><td>macOS 14 or later · install from the <a href="../">download page</a></td></tr>
+      </table>
+    </div>
+    <p>The two apps only work together. With just one installed, nothing happens.
+      Keep the devices close to each other with Wi‑Fi and Bluetooth on for both.
+      They are most reliable when joined to the same Wi‑Fi network.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Connecting for the first time</h2>
+    <ol>
+      <li>Open TrackpadServer on your Mac. It doesn't appear in the Dock, only as an icon in the menu bar.</li>
+      <li>Open TrackpadRemote on your iPhone and allow <strong>Local Network</strong> access.</li>
+      <li>If there is one Mac nearby, it connects on its own. If there are several, pick yours from the list.</li>
+      <li>As soon as they connect, your Mac asks for <strong>Accessibility</strong> permission. Allow it so the cursor can move.</li>
+    </ol>
+  </section>
+
+  <section class="panel faq">
+    <h2>Frequently asked questions</h2>
+
+    <details>
+      <summary>My iPhone can't find my Mac</summary>
+      <ul>
+        <li>Check that the TrackpadServer icon is in your Mac's menu bar. If it isn't, open the app again.</li>
+        <li>On your iPhone, go to <strong>Settings › Privacy &amp; Security › Local Network</strong> and make sure TrackpadRemote is on.
+          If you tapped "Don't Allow" the first time, turn it on here.</li>
+        <li>Turn on Wi‑Fi and Bluetooth on both devices. Airplane Mode or a Personal Hotspot connection can keep them from finding each other.</li>
+        <li>Work and school Wi‑Fi networks sometimes block devices from talking to each other. In that case, check whether they connect over Bluetooth with Wi‑Fi left on.</li>
+        <li>If another iPhone is already connected to that Mac, it won't accept a new one. Only one iPhone can connect at a time.</li>
+      </ul>
+    </details>
+
+    <details>
+      <summary>It connected, but the cursor doesn't move</summary>
+      <p>Your Mac hasn't granted Accessibility permission. When that happens, the menu bar icon changes to a <strong>warning triangle</strong>.</p>
+      <ol>
+        <li>Click the menu bar icon › <strong>Open Accessibility Settings…</strong></li>
+        <li>Turn on TrackpadServer in the list.</li>
+      </ol>
+    </details>
+
+    <details>
+      <summary>Accessibility is on, but the cursor still doesn't move</summary>
+      <p>After you update the app, macOS may stop honoring the permission even though it still shows as on in the list.</p>
+      <ol>
+        <li>In <strong>System Settings › Privacy &amp; Security › Accessibility</strong>, select TrackpadServer and remove it with the <kbd>−</kbd> button.</li>
+        <li>Quit TrackpadServer, open it again, then connect your iPhone and allow the permission again.</li>
+      </ol>
+    </details>
+
+    <details>
+      <summary>Which gestures can I use?</summary>
+      <div class="table-wrap">
+        <table>
+          <tr><th>Gesture</th><th>Action</th></tr>
+          <tr><td>Slide one finger / tap</td><td>Move the cursor / click (tap two or three times quickly for a double or triple click)</td></tr>
+          <tr><td>Double-tap and drag</td><td>Drag</td></tr>
+          <tr><td>Two-finger tap</td><td>Right-click</td></tr>
+          <tr><td>Slide two fingers / pinch or spread</td><td>Scroll / zoom out or in</td></tr>
+          <tr><td>Three-finger tap</td><td>Look up the word under the pointer in the dictionary</td></tr>
+          <tr><td>Three or four fingers up / down</td><td>Mission Control / App Exposé</td></tr>
+          <tr><td>Three or four fingers left or right</td><td>Switch desktops (Spaces)</td></tr>
+          <tr><td>Pinch / spread with thumb and three fingers</td><td>Launchpad (Apps) / Show Desktop</td></tr>
+        </table>
+      </div>
+    </details>
+
+    <details>
+      <summary>Three- and four-finger gestures don't work</summary>
+      <p>These gestures are sent as the standard macOS keyboard shortcuts. If you changed or turned off a shortcut, that action won't happen.</p>
+      <p>In <strong>System Settings › Keyboard › Keyboard Shortcuts</strong>, make sure these are on:</p>
+      <ul>
+        <li>Mission Control › Mission Control — <kbd>⌃↑</kbd> (swipe up)</li>
+        <li>Mission Control › Application windows — <kbd>⌃↓</kbd> (swipe down)</li>
+        <li>Mission Control › Move left a space / Move right a space — <kbd>⌃←</kbd> <kbd>⌃→</kbd> (swipe left or right)</li>
+        <li>Mission Control › Show Desktop — <kbd>F11</kbd> (spread four fingers)</li>
+        <li>Look Up in Dictionary — <kbd>⌃⌘D</kbd> (three-finger tap)</li>
+      </ul>
+      <p>Also check that swipes aren't turned off in the iPhone app's <strong>Settings</strong>.</p>
+    </details>
+
+    <details>
+      <summary>Zoom jumps in steps instead of moving smoothly</summary>
+      <p>That's by design. Pinches are sent as the <kbd>⌘=</kbd> / <kbd>⌘-</kbd> shortcuts, so zoom follows each app's own zoom steps.
+        Use <strong>Sensitivity</strong> under Two-Finger Zoom in the iPhone app's settings to set how far you pinch for each step.</p>
+    </details>
+
+    <details>
+      <summary>The pointer is too fast or too slow</summary>
+      <p>Open <strong>Settings</strong> in the iPhone app (the slider icon at the top right of the connected screen) to change pointer speed, acceleration, scroll speed and scroll direction.</p>
+    </details>
+
+    <details>
+      <summary>My iPhone screen turns off while I'm using it</summary>
+      <p>TrackpadRemote keeps the screen from turning off on its own while it's open. If it still turns off, Low Power Mode may be on or the app went to the background.
+        Open the app again and it reconnects by itself.</p>
+    </details>
+
+    <details>
+      <summary>How do I remove the Mac app?</summary>
+      <ol>
+        <li>Click the menu bar icon › <strong>Quit</strong>.</li>
+        <li>Move TrackpadServer from the Applications folder to the Trash.</li>
+        <li>Remove TrackpadServer from <strong>System Settings › Privacy &amp; Security › Accessibility</strong>.</li>
+      </ol>
+    </details>
+  </section>
+
+  <section class="panel">
+    <h2>Contact</h2>
+    <p>If none of this helped, or you found a bug, tell us in the iPhone app under <strong>Settings › Support</strong>, or open an issue on <a href="https://github.com/M1zz/TrackpadRemote/issues">GitHub Issues</a>.
+      Including your iPhone model and iOS version, your Mac model and macOS version, and the step where things stopped helps us look into it quickly.</p>
+  </section>
+
+  <footer>
+    <span><a href="../">Download</a></span><span><a href="../privacy/">Privacy Policy</a></span>
+  </footer>
+</main>
+</body>
+</html>
