@@ -1,6 +1,36 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
+    "Connect ${applicationName} to my computer" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} 컴퓨터에 연결해줘"
+          }
+        }
+      }
+    },
+    "Control my computer with ${applicationName}" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName}로 컴퓨터 조작할래"
+          }
+        }
+      }
+    },
+    "Get the computer app link for ${applicationName}" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "${applicationName} 컴퓨터 앱 링크 줘"
+          }
+        }
+      }
+    },
     "Open ${applicationName}" : {
       "localizations" : {
         "ko" : {
@@ -11,42 +41,12 @@
         }
       }
     },
-    "Connect ${applicationName} to my Mac" : {
+    "Send the ${applicationName} computer app link" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} Mac에 연결해줘"
-          }
-        }
-      }
-    },
-    "Control my Mac with ${applicationName}" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "${applicationName}로 Mac 조작할래"
-          }
-        }
-      }
-    },
-    "Get the Mac app link for ${applicationName}" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "${applicationName} Mac 앱 링크 줘"
-          }
-        }
-      }
-    },
-    "Send the ${applicationName} Mac app link" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "${applicationName} Mac 앱 받는 링크 보내줘"
+            "value" : "${applicationName} 컴퓨터 앱 받는 링크 보내줘"
           }
         }
       }

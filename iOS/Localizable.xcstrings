@@ -1,102 +1,22 @@
 {
   "sourceLanguage" : "en",
   "strings" : {
-    "Open Trackpad" : {
+    "Acceleration" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "트랙패드 열기"
+            "value" : "가속"
           }
         }
       }
     },
-    "Opens the trackpad. It connects to your Mac by itself when only one Mac is nearby." : {
+    "Computer App Link" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "트랙패드를 엽니다. 근처에 Mac이 하나뿐이면 알아서 연결해요."
-          }
-        }
-      }
-    },
-    "Get Mac App Link" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mac 앱 링크 받기"
-          }
-        }
-      }
-    },
-    "Gives the download page for TrackpadServer, the Mac app this trackpad needs." : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 트랙패드에 필요한 Mac 앱 TrackpadServer를 받는 페이지를 줍니다."
-          }
-        }
-      }
-    },
-    "Get TrackpadServer for your Mac from this page." : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 페이지에서 Mac용 TrackpadServer를 받을 수 있어요."
-          }
-        }
-      }
-    },
-    "Mac App Link" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mac 앱 링크"
-          }
-        }
-      }
-    },
-    "Settings" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "설정"
-          }
-        }
-      }
-    },
-    "Your Mac needs an app too" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mac에도 앱이 필요해요"
-          }
-        }
-      }
-    },
-    "This app works with TrackpadServer on your Mac.\nKeep it running there, and turn on Wi-Fi and Bluetooth on both devices." : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "이 앱은 Mac용 TrackpadServer와 함께 동작합니다.\nMac에서 실행해 두고, 두 기기 모두 Wi-Fi와 Bluetooth를 켜 주세요."
-          }
-        }
-      }
-    },
-    "Send Download Link to Mac" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mac으로 다운로드 링크 보내기"
+            "value" : "컴퓨터 앱 링크"
           }
         }
       }
@@ -111,16 +31,6 @@
         }
       }
     },
-    "Looking for your Mac…" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mac을 찾는 중…"
-          }
-        }
-      }
-    },
     "Disconnect" : {
       "localizations" : {
         "ko" : {
@@ -131,222 +41,12 @@
         }
       }
     },
-    "Speed" : {
+    "Done" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "속도"
-          }
-        }
-      }
-    },
-    "Slower" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "느리게"
-          }
-        }
-      }
-    },
-    "Faster" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "빠르게"
-          }
-        }
-      }
-    },
-    "Acceleration" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "가속"
-          }
-        }
-      }
-    },
-    "Pointer" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "포인터"
-          }
-        }
-      }
-    },
-    "With acceleration off, the pointer moves at the same rate whether you glide slowly or flick fast. Aiming gets more predictable, but crossing the screen takes several swipes." : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "가속을 끄면 천천히 움직이든 빠르게 튕기든 같은 비율로 이동합니다. 조준은 예측하기 쉬워지지만 화면을 가로지르려면 여러 번 쓸어야 합니다."
-          }
-        }
-      }
-    },
-    "Natural Scrolling" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "자연스러운 방향"
-          }
-        }
-      }
-    },
-    "Scrolling" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스크롤"
-          }
-        }
-      }
-    },
-    "With natural scrolling, content follows your finger. Turn it off and content moves the opposite way." : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "자연스러운 방향에서는 내용이 손가락을 따라옵니다. 끄면 손가락과 반대로 움직입니다."
-          }
-        }
-      }
-    },
-    "Pinch to Zoom" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "핀치로 확대/축소"
-          }
-        }
-      }
-    },
-    "Sensitivity" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "민감도"
-          }
-        }
-      }
-    },
-    "Less" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "둔하게"
-          }
-        }
-      }
-    },
-    "More" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "예민하게"
-          }
-        }
-      }
-    },
-    "Two-Finger Zoom" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "두 손가락 확대"
-          }
-        }
-      }
-    },
-    "When off, two fingers always scroll. Zoom is sent as the ⌘= and ⌘- shortcuts, so it moves in steps rather than smoothly." : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "끄면 두 손가락은 항상 스크롤로만 동작합니다. 확대는 ⌘=/⌘- 단축키로 전달되므로 연속이 아니라 단계적입니다."
-          }
-        }
-      }
-    },
-    "Swipe Gestures" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "스와이프 사용"
-          }
-        }
-      }
-    },
-    "Longer" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "길게"
-          }
-        }
-      }
-    },
-    "Shorter" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "짧게"
-          }
-        }
-      }
-    },
-    "Three- and Four-Finger Swipes" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "세·네 손가락 스와이프"
-          }
-        }
-      }
-    },
-    "Up: Mission Control · Down: App Exposé · Left and right: switch Spaces. They won't work if you changed or turned off these shortcuts (⌃↑ ⌃↓ ⌃← ⌃→) on your Mac." : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "위: Mission Control · 아래: App Exposé · 좌우: 스페이스 이동. Mac에서 해당 단축키(⌃↑ ⌃↓ ⌃← ⌃→)를 바꾸거나 껐다면 동작하지 않습니다."
-          }
-        }
-      }
-    },
-    "Send Mac App Download Link" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mac 앱 다운로드 링크 보내기"
-          }
-        }
-      }
-    },
-    "Mac App" : {
-      "localizations" : {
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Mac 앱"
+            "value" : "완료"
           }
         }
       }
@@ -361,12 +61,142 @@
         }
       }
     },
-    "Support" : {
+    "Faster" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지원"
+            "value" : "빠르게"
+          }
+        }
+      }
+    },
+    "Get Computer App Link" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "컴퓨터 앱 링크 받기"
+          }
+        }
+      }
+    },
+    "Get TrackpadServer for your computer from this page." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 페이지에서 컴퓨터용 TrackpadServer를 받을 수 있어요."
+          }
+        }
+      }
+    },
+    "Gives the download page for TrackpadServer, the computer app this trackpad needs." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 트랙패드에 필요한 컴퓨터 앱 TrackpadServer를 받는 페이지를 줍니다."
+          }
+        }
+      }
+    },
+    "Less" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "둔하게"
+          }
+        }
+      }
+    },
+    "Longer" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "길게"
+          }
+        }
+      }
+    },
+    "Looking for your Mac…" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac을 찾는 중…"
+          }
+        }
+      }
+    },
+    "Mac App" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 앱"
+          }
+        }
+      }
+    },
+    "More" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "예민하게"
+          }
+        }
+      }
+    },
+    "Natural Scrolling" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자연스러운 방향"
+          }
+        }
+      }
+    },
+    "Open Trackpad" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "트랙패드 열기"
+          }
+        }
+      }
+    },
+    "Opens the trackpad. It connects by itself when only one computer is nearby." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "트랙패드를 엽니다. 근처에 컴퓨터가 하나뿐이면 알아서 연결해요."
+          }
+        }
+      }
+    },
+    "Pinch to Zoom" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "핀치로 확대/축소"
+          }
+        }
+      }
+    },
+    "Pointer" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포인터"
           }
         }
       }
@@ -381,12 +211,182 @@
         }
       }
     },
-    "Done" : {
+    "Scrolling" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "완료"
+            "value" : "스크롤"
+          }
+        }
+      }
+    },
+    "Send Download Link to Mac" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac으로 다운로드 링크 보내기"
+          }
+        }
+      }
+    },
+    "Send Mac App Download Link" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 앱 다운로드 링크 보내기"
+          }
+        }
+      }
+    },
+    "Sensitivity" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "민감도"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "설정"
+          }
+        }
+      }
+    },
+    "Shorter" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "짧게"
+          }
+        }
+      }
+    },
+    "Slower" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "느리게"
+          }
+        }
+      }
+    },
+    "Speed" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "속도"
+          }
+        }
+      }
+    },
+    "Support" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지원"
+          }
+        }
+      }
+    },
+    "Swipe Gestures" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "스와이프 사용"
+          }
+        }
+      }
+    },
+    "This app works with TrackpadServer on your Mac.\nKeep it running there, and turn on Wi-Fi and Bluetooth on both devices." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 앱은 Mac용 TrackpadServer와 함께 동작합니다.\nMac에서 실행해 두고, 두 기기 모두 Wi-Fi와 Bluetooth를 켜 주세요."
+          }
+        }
+      }
+    },
+    "Three- and Four-Finger Swipes" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세·네 손가락 스와이프"
+          }
+        }
+      }
+    },
+    "Two-Finger Zoom" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 손가락 확대"
+          }
+        }
+      }
+    },
+    "Up: Mission Control · Down: App Exposé · Left and right: switch Spaces. They won't work if you changed or turned off these shortcuts (⌃↑ ⌃↓ ⌃← ⌃→) on your Mac." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "위: Mission Control · 아래: App Exposé · 좌우: 스페이스 이동. Mac에서 해당 단축키(⌃↑ ⌃↓ ⌃← ⌃→)를 바꾸거나 껐다면 동작하지 않습니다."
+          }
+        }
+      }
+    },
+    "When off, two fingers always scroll. Zoom is sent as the ⌘= and ⌘- shortcuts, so it moves in steps rather than smoothly." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끄면 두 손가락은 항상 스크롤로만 동작합니다. 확대는 ⌘=/⌘- 단축키로 전달되므로 연속이 아니라 단계적입니다."
+          }
+        }
+      }
+    },
+    "With acceleration off, the pointer moves at the same rate whether you glide slowly or flick fast. Aiming gets more predictable, but crossing the screen takes several swipes." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가속을 끄면 천천히 움직이든 빠르게 튕기든 같은 비율로 이동합니다. 조준은 예측하기 쉬워지지만 화면을 가로지르려면 여러 번 쓸어야 합니다."
+          }
+        }
+      }
+    },
+    "With natural scrolling, content follows your finger. Turn it off and content moves the opposite way." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "자연스러운 방향에서는 내용이 손가락을 따라옵니다. 끄면 손가락과 반대로 움직입니다."
+          }
+        }
+      }
+    },
+    "Your Mac needs an app too" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac에도 앱이 필요해요"
           }
         }
       }
