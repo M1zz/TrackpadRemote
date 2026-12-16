@@ -83,6 +83,7 @@ targets:
     platform: iOS
     sources:
       - path: UITests
+        type: syncedFolder
     dependencies:
       - target: TrackpadRemote
     settings:
