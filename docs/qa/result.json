@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-16",
+  "commit": "dc2db29",
+  "verdict": "needs-human",
+  "passed": 17,
+  "failed": 1,
+  "device": "iPhone 16 Plus (실기기, iOS 27.2.1)",
+  "locales": ["ko", "en-US"],
+  "bugs": [
+    {"id": "B1", "title": "한국어 화면의 알림 버튼이 영어 'OK' 로 나온다 (백업했어요 · 복원 안내)", "severity": "minor", "locale": "ko", "test": "TrackpadRemoteUITests/QALocaleUITests/testLocale_ko_AlertButtonIsKorean"}
+  ],
+  "suspects": [
+    {"id": "S1", "title": "백업 목록에 늘 한 줄만 남는다 — 새 백업이 그전 백업(자동 포함)을 지우고, 되돌린 백업도 사라진다", "severity": "minor", "locale": "", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_BackupNowAddsEntry"},
+    {"id": "S2", "title": "앱 이름이 곳곳에서 다르다 — 스토어 '내패드/NaePad', Siri 문구 'Trackpad', 단축어 버튼 'TrackpadRemote 단축어'", "severity": "minor", "locale": "", "test": "TrackpadRemoteUITests/QAButtonsUITests/testButtons_SiriScreenOpensAndBack"},
+    {"id": "S3", "title": "피드백 양식 예시 문구가 이 앱과 맞지 않는다 (목록 항목 저장, 동기화 · 백업, 데이터가 사라졌어요)", "severity": "minor", "locale": "", "test": "TrackpadRemoteUITests/QAButtonsUITests/testButtons_FeedbackScreen"}
+  ],
+  "notChecked": [
+    "맥 찾기 · 연결 (이 Mac 의 커서를 실제로 움직이게 되어 자동으로 하지 않음)",
+    "트랙패드 제스처 전부: 이동 · 탭 클릭 · 더블 클릭 · 끌기 · 두 손가락 탭 · 스크롤 · 확대 · 세 손가락 찾아보기 · 세·네 손가락 스와이프 · 네 손가락 오므리기/벌리기",
+    "패드가 맥 화면 비율로 그려짐 · 손가락을 다시 대도 커서가 튀지 않음",
+    "설정값이 맥 쪽 동작에 실제로 반영되는지",
+    "AirDrop 으로 링크가 맥에 실제로 도착하는지",
+    "Siri 음성 실행",
+    "리뷰 남기기 · 개인정보 처리방침 · 지원 페이지 · 단축어 앱 버튼 (바깥으로 나감)",
+    "피드백 실제 보내기 · 파일로 내보내기/가져오기 실제 파일 처리",
+    "ko · en-US 외 언어"
+  ],
+  "failures": [
+    {"feature": "한국어 화면", "what": "한국어로 지금 백업을 눌렀더니 '백업했어요' 알림 버튼이 '확인' 이 아니라 영어 'OK' 다", "test": "TrackpadRemoteUITests/QALocaleUITests/testLocale_ko_AlertButtonIsKorean", "locale": "ko"}
+  ],
+  "checks": [
+    {"area": "핵심 기능", "feature": "맥이 없을 때 안내와 다운로드 링크 보내기", "what": "첫 화면에 'Mac을 찾는 중…' 과 맥 앱 안내가 보이고, 링크 보내기를 누르면 AirDrop 공유 창이 떴다가 닫기로 첫 화면에 돌아왔다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QACoreUITests/testCore_NoMac_GuidesAndSharesDownloadLink"},
+    {"area": "핵심 기능", "feature": "설정에서 맥 앱 링크 보내기", "what": "설정의 'Mac 앱 다운로드 링크 보내기' 가 공유 창을 열고 닫으면 설정으로 돌아왔다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QACoreUITests/testCore_SettingsMacAppLinkOpensShare"},
+    {"area": "핵심 기능", "feature": "맥 찾아 연결하기", "what": "이 Mac 의 실제 커서를 움직이게 되어 자동으로 하지 않음 — 사람이 볼 것", "result": "skip"},
+    {"area": "핵심 기능", "feature": "트랙패드 제스처(이동 · 클릭 · 스크롤 · 확대 · 미션 컨트롤 등)", "what": "맥 연결이 필요해 자동으로 하지 않음 — 사람이 볼 것", "result": "skip"},
+    {"area": "핵심 기능", "feature": "Siri 로 트랙패드 열기", "what": "시험에서 Siri 음성을 부를 수 없음 — 사람이 볼 것", "result": "skip"},
+    {"area": "저장", "feature": "기본 설정값", "what": "되돌리기 뒤 네 스위치가 모두 켜져 있고 되돌리기 버튼이 꺼져 있었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_DefaultsAfterReset"},
+    {"area": "저장", "feature": "제스처 스위치 저장", "what": "가속 · 자연스러운 방향 · 핀치 확대 · 스와이프를 끄고 강제 종료 후 다시 켜도 모두 꺼져 있었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_TogglesSurviveRelaunch"},
+    {"area": "저장", "feature": "완료 없이 꺼도 설정 저장", "what": "자연스러운 방향을 끄고 완료를 누르지 않은 채 강제 종료해도 꺼진 채 남았다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_ToggleSurvivesKillWithoutDone"},
+    {"area": "저장", "feature": "포인터 속도 저장", "what": "속도 슬라이더를 끝 쪽으로 옮기고 다시 켜도 같은 값이었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_SliderSurvivesRelaunch"},
+    {"area": "저장", "feature": "기본값으로 되돌리기", "what": "스위치를 끈 뒤 되돌리기를 누르면 켜지고, 다시 켜도 켜져 있었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_ResetSurvivesRelaunch"},
+    {"area": "저장", "feature": "지금 백업", "what": "지금 백업 뒤 '백업했어요' 가 뜨고 목록에 새 '직접 백업' 이 생겼으며 다시 켜도 남아 있었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_BackupNowAddsEntry"},
+    {"area": "저장", "feature": "백업으로 되돌리기", "what": "가속을 끈 상태로 백업 → 켜고 → 그 백업으로 되돌리고 다시 켜니 가속이 꺼져 있었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_RestoreFromBackupBringsSettingsBack"},
+    {"area": "저장", "feature": "되돌리기 직전 상태 보관", "what": "백업으로 되돌린 뒤 다시 켠 목록에 '복원 직전' 백업이 있었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QASaveUITests/testSave_RestoreKeepsPreRestoreBackup"},
+    {"area": "다국어", "feature": "영어 화면", "what": "첫 화면 · 설정 전체 · 피드백 · Siri와 단축어 · 백업을 영어로 돌며 한글 · 키 노출 · 죽음 · 잘린 글이 없었다", "result": "pass", "locale": "en-US", "test": "TrackpadRemoteUITests/QALocaleUITests/testLocale_en_NoKoreanNoKeys"},
+    {"area": "다국어", "feature": "한국어 화면", "what": "같은 화면을 한국어로 돌며 키 노출 · 죽음 · 잘린 글이 없었다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QALocaleUITests/testLocale_ko_NoKeys"},
+    {"area": "다국어", "feature": "한국어 알림", "what": "지금 백업 뒤 '백업했어요' 알림의 버튼이 영어 'OK' 였다", "result": "fail", "locale": "ko", "test": "TrackpadRemoteUITests/QALocaleUITests/testLocale_ko_AlertButtonIsKorean"},
+    {"area": "버튼", "feature": "피드백 화면", "what": "유형 버튼이 골라지고, 빈 채로는 보내기가 꺼져 있으며, 닫기로 설정에 돌아왔다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QAButtonsUITests/testButtons_FeedbackScreen"},
+    {"area": "버튼", "feature": "피드백 보내기 켜짐", "what": "문제 종류를 고르고 필수 칸을 적으니 보내기가 켜졌다(보내지는 않음)", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QAButtonsUITests/testButtons_FeedbackSendEnablesWithText"},
+    {"area": "버튼", "feature": "Siri와 단축어 화면", "what": "열리고 단축어 두 개가 보이며 뒤로 설정에 돌아왔다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QAButtonsUITests/testButtons_SiriScreenOpensAndBack"},
+    {"area": "버튼", "feature": "백업 파일 내보내기 · 가져오기", "what": "두 버튼 모두 파일 창이 열리고 취소로 백업 화면에 돌아왔다", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QAButtonsUITests/testButtons_BackupExportImportOpenAndCancel"},
+    {"area": "버튼", "feature": "설정 닫기", "what": "설정을 아래로 쓸어 내리면 닫혔다(완료 버튼은 저장 테스트에서 매번 확인)", "result": "pass", "locale": "ko", "test": "TrackpadRemoteUITests/QAButtonsUITests/testButtons_SettingsSwipeDownDismisses"},
+    {"area": "버튼", "feature": "리뷰 남기기 · 개인정보 처리방침 · 지원 페이지 · 단축어 앱 버튼", "what": "바깥으로 나가는 버튼이라 있는지까지만 보고 누르지 않음", "result": "skip"}
+  ]
+}
