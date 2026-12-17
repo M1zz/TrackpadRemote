@@ -39,6 +39,7 @@ targets:
       - path: iOS
       - path: Shared
       - path: Resources/Assets-iOS.xcassets
+      - path: Resources/AppIcon.icon
     dependencies:
       - package: LeeoKit
     info:
@@ -99,6 +100,7 @@ targets:
       - path: macOS
       - path: Shared
       - path: Resources/Assets-macOS.xcassets
+      - path: Resources/AppIcon.icon
     info:
       path: Resources/TrackpadServer-Info.plist
       properties:

@@ -17,6 +17,7 @@
 		7CEAA3C74D2DB1EB514E7F4F /* ServerManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 675E954C434223DF36E62BDC /* ServerManager.swift */; };
 		843E7D1FFBBE3D5AB29B5407 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = A718FE5D6C138B341933758B /* LeeoKit */; };
 		956DA37122244AA3E2D0C283 /* InputPacket.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADF3C34B1EC97BB56A75D09D /* InputPacket.swift */; };
+		A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		98609648EA73766CF8D126D5 /* Assets-macOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3415F9AAFB2A8F435DE01BEF /* Assets-macOS.xcassets */; };
 		AB30C58BD86724B0591D3AFC /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 27F844A0CAEC120932A9AA5E /* PrivacyInfo.xcprivacy */; };
 		ABAA47B0BD45DD3EC003D78F /* TrackpadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846DB57D5D91FA0FC5466BD6 /* TrackpadView.swift */; };
@@ -25,6 +26,7 @@
 		D26AE7A4EE05B9CEB2E0F7D8 /* TrackpadServerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4859DCE736F35F9470B6D4C3 /* TrackpadServerApp.swift */; };
 		D30DDF9BB36A4C5F07DA9834 /* CompanionLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 007DF4A1A7B7950F18D8BAE2 /* CompanionLinks.swift */; };
 		DDA050D86129974C64B69C26 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8BCB58844A9B3745D2CD0D42 /* SettingsView.swift */; };
+		A1C0DE5E1C0A11CE00000003 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */; };
 		DF806B8DDD164D35126AC648 /* Assets-iOS.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 43ADF6A9C78EFCC0B90395BA /* Assets-iOS.xcassets */; };
 		E1E110D6E5933166A834FDCB /* CompanionWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50F97AD7F247A0462175479F /* CompanionWindow.swift */; };
 		E3EE9B8D074B54D77A107AD3 /* EventInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDAAAAF3104DE590AFF569FA /* EventInjector.swift */; };
@@ -47,6 +49,7 @@
 		27F844A0CAEC120932A9AA5E /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		29F7DDCF6781D94746D89412 /* TrackpadRemoteSpec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrackpadRemoteSpec.swift; sourceTree = "<group>"; };
 		2D69C600F1886E4FA0C130DD /* PadSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PadSettings.swift; sourceTree = "<group>"; };
+		A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		3415F9AAFB2A8F435DE01BEF /* Assets-macOS.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets-macOS.xcassets"; sourceTree = "<group>"; };
 		4028D9C8E12D10D29398615D /* TrackpadRemoteUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = TrackpadRemoteUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		43ADF6A9C78EFCC0B90395BA /* Assets-iOS.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets-iOS.xcassets"; sourceTree = "<group>"; };
@@ -168,6 +171,7 @@
 			children = (
 				43ADF6A9C78EFCC0B90395BA /* Assets-iOS.xcassets */,
 				3415F9AAFB2A8F435DE01BEF /* Assets-macOS.xcassets */,
+				A1C0DE5E1C0A11CE00000001 /* AppIcon.icon */,
 			);
 			path = Resources;
 			sourceTree = "<group>";
@@ -289,6 +293,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				98609648EA73766CF8D126D5 /* Assets-macOS.xcassets in Resources */,
+				A1C0DE5E1C0A11CE00000002 /* AppIcon.icon in Resources */,
 				39836619D4CDA47A9ACC34DF /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -299,6 +304,7 @@
 			files = (
 				40FEC58CF9B8F641F7BCE3B5 /* AppShortcuts.xcstrings in Resources */,
 				DF806B8DDD164D35126AC648 /* Assets-iOS.xcassets in Resources */,
+				A1C0DE5E1C0A11CE00000003 /* AppIcon.icon in Resources */,
 				EAEEF42FD269FEB76B4BD05A /* Localizable.xcstrings in Resources */,
 				AB30C58BD86724B0591D3AFC /* PrivacyInfo.xcprivacy in Resources */,
 			);
