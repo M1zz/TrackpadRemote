@@ -85,6 +85,7 @@ struct SettingsView: View {
                 Section {
                     // 의견 보내기 · 리뷰 남기기 · 개인정보 처리방침 · 지원 페이지 · Siri와 단축어 · 버전. 전부 LeeoKit 이 준다.
                     LeeoSupportSection<TrackpadRemoteSpec>()
+                    NavigationLink(LeeoRoadmapText.entry) { LeeoRoadmapView<TrackpadRemoteSpec>() }
                 } header: {
                     Text("Support")
                 }

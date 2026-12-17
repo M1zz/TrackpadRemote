@@ -52,3 +52,22 @@ enum TrackpadRemoteSpec: LeeoAppSpec {
         ]
     )
 }
+
+// MARK: - 앞으로 만들 것
+//
+// 설정 ▸ 앞으로 만들 기능(`LeeoRoadmapView`)이 이 목록을 그대로 보여 준다.
+// 개발하다 "이건 다음에" 가 생기면 여기에 한 줄을 더한다. 새 항목은 `.planned`, 손대기 시작하면 `.building`,
+// 내보내면 `.shipped("버전")`. id 는 한 번 정하면 바꾸지 않는다. 문구는 사용자 말로, 앱의 모든 언어로 채운다.
+extension TrackpadRemoteSpec {
+    static var roadmap: [LeeoRoadmapItem] {[
+        .init(id: "keyboard", status: .planned,
+              title: String(localized: "Type on your Mac", comment: "Roadmap item: keyboard"),
+              detail: String(localized: "Type on your iPhone keyboard and the text appears on your Mac.", comment: "Roadmap item detail: keyboard")),
+        .init(id: "presenter", status: .planned,
+              title: String(localized: "Presentation remote", comment: "Roadmap item: presenter"),
+              detail: String(localized: "Big buttons for next and previous slide while you present.", comment: "Roadmap item detail: presenter")),
+        .init(id: "media", status: .planned,
+              title: String(localized: "Volume and playback", comment: "Roadmap item: media"),
+              detail: String(localized: "Change the volume and play or pause without reaching for your Mac.", comment: "Roadmap item detail: media")),
+    ]}
+}

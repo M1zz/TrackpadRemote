@@ -29,7 +29,7 @@ settings:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    from: 3.87.1
+    from: 3.89.0
 
 targets:
   TrackpadRemote:
