@@ -26,6 +26,8 @@ struct TrackpadRemoteApp: App {
                 .leeoCelebrations(appName: TrackpadRemoteSpec.displayName)
                 // Mac 에 이어 써 본 뒤 즐겁게 쓰는지 한 번 묻는다 (만족 → 리뷰, 아쉬움 → 의견, LeeoKit)
                 .leeoSatisfactionCheck(TrackpadRemoteSpec.self)
+                // 팁 상품을 불러오고 끝나지 않은 팁을 마저 센다.
+                .task { await TrackpadRemoteSpec.tipJar.startStandalone() }
         }
     }
 }

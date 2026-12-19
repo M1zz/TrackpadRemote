@@ -1,5 +1,21 @@
 # 릴리즈 노트
 
+## 2026.51.1
+
+### 앱스토어 (한국어, ko)
+
+처음 연결하면 제스처 안내가 나와요
+설정에서 언제든 제스처를 다시 볼 수 있어요
+VoiceOver로도 트랙패드를 쓸 수 있어요
+연결되거나 끊기면 VoiceOver가 알려 줘요
+
+### App Store (English)
+
+A short gesture guide appears the first time you connect
+See every gesture anytime in Settings
+The trackpad now works with VoiceOver
+VoiceOver tells you when your Mac connects or drops
+
 ## 2026.50.1
 
 ### 앱스토어 (한국어, ko)

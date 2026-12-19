@@ -2,11 +2,16 @@
 //  ReviewDemoUITests.swift
 //  App Review 가 요구한 "실기기 사용 영상" 을 사람 손 없이 찍기 위한 시연 흐름.
 //  Mac 에서 TrackpadServer 가 떠 있어야 한다. 화면 녹화는 바깥에서 한다.
+//  기능을 가리는 테스트가 아니라 녹화 도구라, 찍을 때만 돈다 — 연결할 Mac 이름을 넘긴다:
+//    TEST_RUNNER_DEMO_MAC=iMac xcodebuild test -only-testing:TrackpadRemoteUITests/ReviewDemoUITests …
 //
 import XCTest
 
 final class ReviewDemoUITests: XCTestCase {
     func testReviewDemo() throws {
+        guard let demoMac = ProcessInfo.processInfo.environment["DEMO_MAC"] else {
+            throw XCTSkip("시연 녹화용 — DEMO_MAC 을 줄 때만 돈다")
+        }
         let app = XCUIApplication()
         XCUIDevice.shared.press(.home)
         sleep(2)
@@ -22,7 +27,7 @@ final class ReviewDemoUITests: XCTestCase {
         // 찾아낸 Mac 을 눌러 연결한다 (이미 자동 연결됐으면 건너뛴다).
         let connected = app.buttons["Disconnect"]
         if !connected.waitForExistence(timeout: 6) {
-            let mac = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] %@", ProcessInfo.processInfo.environment["DEMO_MAC"] ?? "iMac")).firstMatch
+            let mac = app.buttons.matching(NSPredicate(format: "label CONTAINS[c] %@", demoMac)).firstMatch
             XCTAssertTrue(mac.waitForExistence(timeout: 30), "Mac 을 찾지 못했다")
             sleep(2)
             mac.tap()

@@ -44,6 +44,17 @@
             parallelizable = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
+               BlueprintIdentifier = "A7F981584AA2089DB812C772"
+               BuildableName = "TrackpadRemoteTests.xctest"
+               BlueprintName = "TrackpadRemoteTests"
+               ReferencedContainer = "container:TrackpadRemote.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
+         <TestableReference
+            skipped = "NO"
+            parallelizable = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
                BlueprintIdentifier = "699756560406C415AB748458"
                BuildableName = "TrackpadRemoteUITests.xctest"
                BlueprintName = "TrackpadRemoteUITests"

@@ -31,8 +31,13 @@ enum TrackpadRemoteSpec: LeeoAppSpec {
         createsAccounts: false
     )
 
-    /// 무료 앱. 파는 것이 없다.
+    /// 무료 앱. 기능은 팔지 않고 응원(팁)만 받는다.
     static let monetization = LeeoMonetization.free
+
+    /// 개발자 응원(팁). 소모성 세 가지, 작은 것부터. 기능을 열지 않는다 — 무료 앱이라 혼자 돈다(`startStandalone`).
+    @MainActor static let tipJar = LeeoTipJar(config: LeeoTipJarConfig(productIDs: [
+        "com.leeo.TrackpadRemote.tip.small", "com.leeo.TrackpadRemote.tip.medium", "com.leeo.TrackpadRemote.tip.large",
+    ]))
 
     /// 기본(no-op)에서 실제 싱크로 바꾸는 것이 사용 통계를 켠다.
     static let analytics: any LeeoAnalytics = LeeoUsageAnalytics(spec: TrackpadRemoteSpec.self)

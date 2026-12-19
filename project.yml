@@ -2,6 +2,10 @@ name: TrackpadRemote
 options:
   bundleIdPrefix: com.hyunholee
   createIntermediateGroups: true
+  # XcodeGen 은 .icon 의 파일 종류를 모른다 — 적어 두지 않으면 Icon Composer 아이콘이 빌드에 안 들어간다.
+  postGenCommand: >-
+    sed -i '' 's|isa = PBXFileReference; path = AppIcon.icon;|isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon;|'
+    TrackpadRemote.xcodeproj/project.pbxproj
   deploymentTarget:
     iOS: "17.0"
     macOS: "14.0"
@@ -29,7 +33,7 @@ settings:
 packages:
   LeeoKit:
     url: https://github.com/M1zz/LeeoKit.git
-    from: 3.89.0
+    from: 3.92.0
 
 targets:
   TrackpadRemote:
@@ -76,7 +80,23 @@ targets:
         CODE_SIGN_ENTITLEMENTS: Resources/TrackpadRemote.entitlements
     scheme:
       testTargets:
+        - TrackpadRemoteTests
         - TrackpadRemoteUITests
+
+  # 패드 설정 계산 · 저장과 LeeoKit 출시 점검 (Tests/)
+  TrackpadRemoteTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: Tests
+        type: syncedFolder
+    dependencies:
+      - target: TrackpadRemote
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.leeo.TrackpadRemote.Tests
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
 
   # App Review 시연 영상을 실기기에서 손 없이 찍는 UI 테스트 (UITests/ReviewDemoUITests.swift)
   TrackpadRemoteUITests:

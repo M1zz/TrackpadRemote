@@ -11,6 +11,16 @@
         }
       }
     },
+    "App Exposé" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "App Exposé"
+          }
+        }
+      }
+    },
     "Big buttons for next and previous slide while you present." : {
       "comment" : "Roadmap item detail: presenter",
       "localizations" : {
@@ -33,6 +43,16 @@
         }
       }
     },
+    "Click" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "클릭"
+          }
+        }
+      }
+    },
     "Computer App Link" : {
       "localizations" : {
         "ko" : {
@@ -43,12 +63,32 @@
         }
       }
     },
+    "Connected to %@" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@에 연결됨"
+          }
+        }
+      }
+    },
     "Connecting to %@…" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "%@에 연결하는 중…"
+          }
+        }
+      }
+    },
+    "Connects to this Mac" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 Mac에 연결합니다"
           }
         }
       }
@@ -73,6 +113,26 @@
         }
       }
     },
+    "Double-click" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "더블 클릭"
+          }
+        }
+      }
+    },
+    "Drag" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "끌어서 옮기기"
+          }
+        }
+      }
+    },
     "Each Mac needs TrackpadServer installed to connect. Send the link with AirDrop and it opens right in the Mac's browser." : {
       "localizations" : {
         "ko" : {
@@ -89,6 +149,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "빠르게"
+          }
+        }
+      }
+    },
+    "Gestures" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "제스처"
           }
         }
       }
@@ -123,6 +193,16 @@
         }
       }
     },
+    "Lay your iPhone flat with TOP facing away from you." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "TOP 표시가 바깥쪽을 향하게 아이폰을 눕혀 두세요."
+          }
+        }
+      }
+    },
     "Less" : {
       "localizations" : {
         "ko" : {
@@ -139,6 +219,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "길게"
+          }
+        }
+      }
+    },
+    "Look up a word" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "단어 찾아보기"
           }
         }
       }
@@ -163,6 +253,16 @@
         }
       }
     },
+    "Mission Control" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mission Control"
+          }
+        }
+      }
+    },
     "More" : {
       "localizations" : {
         "ko" : {
@@ -173,12 +273,42 @@
         }
       }
     },
+    "Move the pointer" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "포인터 움직이기"
+          }
+        }
+      }
+    },
     "Natural Scrolling" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "자연스러운 방향"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다음"
+          }
+        }
+      }
+    },
+    "One and two fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "한 손가락과 두 손가락"
           }
         }
       }
@@ -199,6 +329,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "트랙패드를 엽니다. 근처에 컴퓨터가 하나뿐이면 알아서 연결해요."
+          }
+        }
+      }
+    },
+    "Pinch four fingers together" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "네 손가락 오므리기"
+          }
+        }
+      }
+    },
+    "Pinch or spread two fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 손가락을 오므리거나 벌리기"
           }
         }
       }
@@ -244,12 +394,42 @@
         }
       }
     },
+    "Right-click" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "오른쪽 클릭"
+          }
+        }
+      }
+    },
+    "Scroll" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "스크롤"
+          }
+        }
+      }
+    },
     "Scrolling" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "스크롤"
+          }
+        }
+      }
+    },
+    "See your apps" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "앱 목록 보기"
           }
         }
       }
@@ -304,6 +484,46 @@
         }
       }
     },
+    "Show the desktop" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "데스크탑 보기"
+          }
+        }
+      }
+    },
+    "Skip" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "건너뛰기"
+          }
+        }
+      }
+    },
+    "Slide one finger" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "한 손가락으로 쓸기"
+          }
+        }
+      }
+    },
+    "Slide two fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 손가락으로 쓸기"
+          }
+        }
+      }
+    },
     "Slower" : {
       "localizations" : {
         "ko" : {
@@ -320,6 +540,26 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "속도"
+          }
+        }
+      }
+    },
+    "Spread four fingers apart" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "네 손가락 벌리기"
+          }
+        }
+      }
+    },
+    "Start" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "시작하기"
           }
         }
       }
@@ -344,6 +584,86 @@
         }
       }
     },
+    "Swipe down with three or four fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세·네 손가락으로 아래로 쓸기"
+          }
+        }
+      }
+    },
+    "Swipe left or right with three or four fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세·네 손가락으로 좌우로 쓸기"
+          }
+        }
+      }
+    },
+    "Swipe up with three or four fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세·네 손가락으로 위로 쓸기"
+          }
+        }
+      }
+    },
+    "Switch Spaces" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "스페이스 이동"
+          }
+        }
+      }
+    },
+    "Tap" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "탭"
+          }
+        }
+      }
+    },
+    "Tap twice, then hold and move" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 번 탭한 뒤 누른 채 움직이기"
+          }
+        }
+      }
+    },
+    "Tap with three fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세 손가락으로 탭"
+          }
+        }
+      }
+    },
+    "Tap with two fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "두 손가락으로 탭"
+          }
+        }
+      }
+    },
     "This app works with TrackpadServer on your Mac.\nKeep it running there, and turn on Wi-Fi and Bluetooth on both devices." : {
       "localizations" : {
         "ko" : {
@@ -354,12 +674,42 @@
         }
       }
     },
+    "Three and four fingers" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "세 손가락과 네 손가락"
+          }
+        }
+      }
+    },
     "Three- and Four-Finger Swipes" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "세·네 손가락 스와이프"
+          }
+        }
+      }
+    },
+    "Touches go straight to your Mac." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "터치가 그대로 Mac에 전해집니다."
+          }
+        }
+      }
+    },
+    "Trackpad" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "트랙패드"
           }
         }
       }
@@ -406,6 +756,16 @@
         }
       }
     },
+    "Use it like a Mac trackpad" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mac 트랙패드처럼 써 보세요"
+          }
+        }
+      }
+    },
     "Volume and playback" : {
       "comment" : "Roadmap item: media",
       "localizations" : {
@@ -447,12 +807,32 @@
         }
       }
     },
+    "You can change speed and gestures anytime in Settings." : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "속도와 제스처는 설정에서 언제든 바꿀 수 있어요."
+          }
+        }
+      }
+    },
     "Your Mac needs an app too" : {
       "localizations" : {
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "Mac에도 앱이 필요해요"
+          }
+        }
+      }
+    },
+    "Zoom out or in" : {
+      "localizations" : {
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "축소와 확대"
           }
         }
       }

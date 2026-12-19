@@ -16,6 +16,10 @@ struct ContentView: View {
     @State private var isShowingSettings = false
     #endif
 
+    /// The gesture guide runs once, the first time a Mac connects.
+    @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
+    @State private var isShowingGuide = false
+
     private let padCornerRadius: CGFloat = 20
 
     var body: some View {
@@ -33,6 +37,19 @@ struct ContentView: View {
         }
         .sheet(isPresented: $isShowingSettings) {
             SettingsView(settings: settings)
+                .presentationDragIndicator(.visible)
+        }
+        .fullScreenCover(isPresented: $isShowingGuide) {
+            GestureOnboardingView {
+                hasSeenOnboarding = true
+                isShowingGuide = false
+            }
+        }
+        .onChange(of: connection.state) { _, state in
+            announce(state)
+            if case .connected = state, !hasSeenOnboarding {
+                isShowingGuide = true
+            }
         }
         // Keep the screen awake while acting as a trackpad
         .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
@@ -47,6 +64,9 @@ struct ContentView: View {
                 Label(macName, systemImage: "laptopcomputer")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
+                    .lineLimit(1)
+                    .truncationMode(.middle)
+                    .accessibilityLabel("Connected to \(macName)")
                 Spacer()
                 Button {
                     isShowingSettings = true
@@ -98,6 +118,8 @@ struct ContentView: View {
         .padding(.top, 8)
         // Never swallow a touch meant for the pad
         .allowsHitTesting(false)
+        // A cue for the eye; the pad itself tells VoiceOver what it is.
+        .accessibilityHidden(true)
     }
 
     // MARK: - Status screens
@@ -123,6 +145,7 @@ struct ContentView: View {
                                         .clipShape(RoundedRectangle(cornerRadius: 12))
                                 }
                                 .buttonStyle(.plain)
+                                .accessibilityHint("Connects to this Mac")
                             }
                         }
                         .frame(maxWidth: 420)
@@ -186,5 +209,21 @@ struct ContentView: View {
             }
             Text(title).font(.headline)
         }
+        .accessibilityElement(children: .combine)
+    }
+
+    /// The whole screen swaps when the Mac comes or goes, and someone using
+    /// VoiceOver with the phone face-up on a desk can't see that it did.
+    private func announce(_ state: ConnectionManager.State) {
+        let message: String
+        switch state {
+        case .connected(let macName):
+            message = String(localized: "Connected to \(macName)")
+        case .searching:
+            message = String(localized: "Looking for your Mac…")
+        case .connecting:
+            return
+        }
+        AccessibilityNotification.Announcement(message).post()
     }
 }

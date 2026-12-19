@@ -14,6 +14,10 @@ struct SettingsView: View {
         NavigationStack {
             Form {
                 Section {
+                    NavigationLink("Gestures") { GestureListView() }
+                }
+
+                Section {
                     slider(value: $settings.pointerSpeed,
                            range: PadSettings.pointerSpeedRange,
                            title: "Speed",
@@ -80,6 +84,10 @@ struct SettingsView: View {
                     Text("Mac App")
                 } footer: {
                     Text("Each Mac needs TrackpadServer installed to connect. Send the link with AirDrop and it opens right in the Mac's browser.")
+                }
+
+                Section {
+                    LeeoTipJarLink<TrackpadRemoteSpec>(tipJar: TrackpadRemoteSpec.tipJar)
                 }
 
                 Section {

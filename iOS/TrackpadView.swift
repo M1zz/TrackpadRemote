@@ -110,6 +110,7 @@ final class TrackpadUIView: UIView {
         super.init(frame: frame)
         isMultipleTouchEnabled = true
         backgroundColor = .clear
+        setUpAccessibility()
     }
 
     required init?(coder: NSCoder) { fatalError("init(coder:) has not been implemented") }
@@ -352,6 +353,36 @@ final class TrackpadUIView: UIView {
         }
     }
 
+    // MARK: - Accessibility
+
+    /// VoiceOver would otherwise eat every touch as its own navigation gesture,
+    /// so the pad asks for direct touch. The actions give Switch Control, Full
+    /// Keyboard Access and the VoiceOver actions rotor a way to click without
+    /// performing the gestures at all.
+    private func setUpAccessibility() {
+        isAccessibilityElement = true
+        accessibilityLabel = String(localized: "Trackpad")
+        accessibilityHint = String(localized: "Touches go straight to your Mac.")
+        accessibilityTraits = .allowsDirectInteraction
+        accessibilityCustomActions = [
+            action("Click") { [InputPacket(type: .leftClick, a: 1)] },
+            // macOS counts a double click from the click state of two clicks in a row.
+            action("Double-click") { [InputPacket(type: .leftClick, a: 1), InputPacket(type: .leftClick, a: 2)] },
+            action("Right-click") { [InputPacket(type: .rightClick, a: 1)] },
+            action("Mission Control") { [InputPacket(type: .swipe, a: Float(SwipeDirection.up.rawValue))] },
+            action("Show the desktop") { [InputPacket(type: .systemAction, a: Float(SystemAction.showDesktop.rawValue))] },
+        ]
+    }
+
+    private func action(_ name: String.LocalizationValue,
+                        _ packets: @escaping () -> [InputPacket]) -> UIAccessibilityCustomAction {
+        UIAccessibilityCustomAction(name: String(localized: name)) { [weak self] _ in
+            guard let send = self?.send else { return false }
+            packets().forEach(send)
+            return true
+        }
+    }
+
     // MARK: - Touch feedback
 
     /// Expanding ring at the point touched. On an absolute pad the finger is the
@@ -383,7 +414,8 @@ final class TrackpadUIView: UIView {
         fade.toValue = 0.0
 
         let group = CAAnimationGroup()
-        group.animations = [scale, fade]
+        // With Reduce Motion the ring only fades where it landed; it doesn't grow.
+        group.animations = UIAccessibility.isReduceMotionEnabled ? [fade] : [scale, fade]
         group.duration = rippleDuration
         group.timingFunction = CAMediaTimingFunction(name: .easeOut)
         group.isRemovedOnCompletion = false
