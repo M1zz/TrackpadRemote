@@ -163,6 +163,8 @@ struct ContentView: View {
                     } label: {
                         Label("Settings", systemImage: "slider.horizontal.3")
                             .font(.footnote)
+                            .frame(minWidth: 44, minHeight: 44)
+                            .contentShape(Rectangle())
                     }
                     .foregroundStyle(.secondary)
                 }
@@ -193,6 +195,7 @@ struct ContentView: View {
                     .font(.footnote.weight(.semibold))
             }
             .buttonStyle(.borderedProminent)
+            .tint(.prominentButton)
         }
         .padding()
         .frame(maxWidth: .infinity)
@@ -226,4 +229,9 @@ struct ContentView: View {
         }
         AccessibilityNotification.Announcement(message).post()
     }
+}
+
+extension Color {
+    /// Fill of prominent buttons: a blue deep enough for small white text (5:1), which the system blue is not.
+    static let prominentButton = Color(red: 0, green: 0.4, blue: 0.87)
 }

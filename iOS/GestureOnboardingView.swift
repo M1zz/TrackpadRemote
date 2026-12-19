@@ -107,6 +107,7 @@ struct GestureOnboardingView: View {
                     .frame(maxWidth: 240)
             }
             .buttonStyle(.borderedProminent)
+            .tint(.prominentButton)
             .controlSize(.large)
             .padding(.vertical, 12)
         }
