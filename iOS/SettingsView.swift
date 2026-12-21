@@ -13,6 +13,14 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             Form {
+                // 요금제와 응원이 맨 위: 개발자 응원하기 → 내 회원 카드(응원한 사람은 브론즈 카드를 받는다)
+                Section {
+                    LeeoTipJarLink<TrackpadRemoteSpec>(tipJar: TrackpadRemoteSpec.tipJar)
+                    LeeoMemberCardRow<TrackpadRemoteSpec>()
+                } header: {
+                    Text(LeeoTipText.planSection)
+                }
+
                 Section {
                     NavigationLink("Gestures") { GestureListView() }
                 }
@@ -84,10 +92,6 @@ struct SettingsView: View {
                     Text("Mac App")
                 } footer: {
                     Text("Each Mac needs TrackpadServer installed to connect. Send the link with AirDrop and it opens right in the Mac's browser.")
-                }
-
-                Section {
-                    LeeoTipJarLink<TrackpadRemoteSpec>(tipJar: TrackpadRemoteSpec.tipJar)
                 }
 
                 Section {
