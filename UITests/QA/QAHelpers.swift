@@ -11,14 +11,16 @@ struct QAText {
     let settings, done, accel, natural, pinch, swipe, reset: String
     let feedback, siri, backup, backupNow, exportFile, importFile: String
     let shareToMac, macAppLink: String
+    let gestures, support, myData, coming: String
 
     static let ko = QAText(
         lang: "ko", locale: "ko_KR",
-        settings: "설정", done: "완료", accel: "가속", natural: "자연스러운 방향",
+        settings: "설정", done: "완료", accel: "가속", natural: "자연스러운 스크롤",
         pinch: "핀치로 확대/축소", swipe: "스와이프 사용", reset: "기본값으로 되돌리기",
         feedback: "피드백 보내기", siri: "Siri와 단축어", backup: "백업 및 복원",
         backupNow: "지금 백업", exportFile: "파일로 내보내기", importFile: "파일에서 가져오기",
-        shareToMac: "Mac으로 다운로드 링크 보내기", macAppLink: "Mac 앱 다운로드 링크 보내기")
+        shareToMac: "Mac으로 다운로드 링크 보내기", macAppLink: "Mac 앱 다운로드 링크 보내기",
+        gestures: "제스처", support: "개발자 응원하기", myData: "내 데이터는 어디에", coming: "앞으로 만들 기능")
 
     static let en = QAText(
         lang: "en", locale: "en_US",
@@ -26,7 +28,8 @@ struct QAText {
         pinch: "Pinch to Zoom", swipe: "Swipe Gestures", reset: "Reset to Defaults",
         feedback: "Send Feedback", siri: "Siri & Shortcuts", backup: "Backup & Restore",
         backupNow: "Back Up Now", exportFile: "Export to File", importFile: "Import from File",
-        shareToMac: "Send Download Link to Mac", macAppLink: "Send Mac App Download Link")
+        shareToMac: "Send Download Link to Mac", macAppLink: "Send Mac App Download Link",
+        gestures: "Gestures", support: "Support the Developer", myData: "Where My Data Lives", coming: "Coming Features")
 }
 
 class QABase: XCTestCase {
@@ -78,13 +81,17 @@ class QABase: XCTestCase {
         }
         func above() -> Bool { e.exists && e.frame.minY < app.windows.firstMatch.frame.minY + 80 }
         // 시트 안 목록은 맨 위에서 아래로 세게 쓸면 시트가 닫힌다 → 짧게 끌어 옮긴다.
+        // 화면 왼쪽 끝에서 끌면 목록이 움직이지 않으므로 가운데를 끌고, 지나쳐서 되돌아갈 때마다 폭을 줄인다.
+        var step: CGFloat = 140, lastDown: Bool?
         func drag(_ down: Bool) {
-            let mid = list.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
-            let to = mid.withOffset(CGVector(dx: 0, dy: down ? 140 : -140))
-            mid.press(forDuration: 0.05, thenDragTo: to, withVelocity: 400, thenHoldForDuration: 0.15)
+            if let l = lastDown, l != down { step = max(40, step * 0.6) }
+            lastDown = down
+            let from = list.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.5))
+            from.press(forDuration: 0.05, thenDragTo: from.withOffset(CGVector(dx: 0, dy: down ? step : -step)),
+                       withVelocity: 400, thenHoldForDuration: 0.3)
         }
-        for _ in 0..<10 where !inside() { drag(above()) }
-        for _ in 0..<10 where !inside() { drag(true) }
+        for _ in 0..<16 where !inside() { drag(above()) }
+        for _ in 0..<16 where !inside() { drag(e.exists ? above() : true) }
         return e
     }
 
@@ -118,6 +125,42 @@ class QABase: XCTestCase {
             if any.count > 1 { any.element(boundBy: any.count - 1).tap() }
         }
         sleep(1)
+    }
+
+    /// 공유 창을 열고 닫는다. 시뮬레이터에는 AirDrop 이 없으므로 공유 창의 닫기 단추로
+    /// ① 누르기 전엔 없고 ② 누르면 뜨고 ③ 닫으면 사라지는지 가린다.
+    func openAndCloseShareSheet(_ button: XCUIElement) {
+        let close = app.buttons["header.closeButton"].firstMatch
+        XCTAssertFalse(close.exists, "누르기 전인데 공유 창이 이미 떠 있다")
+        button.tap()
+        XCTAssertTrue(close.waitForExistence(timeout: 15), "'\(button.label)' 을 눌러도 공유 창이 뜨지 않았다")
+        sleep(2)
+        shot("share")
+        close.tap()
+        XCTAssertTrue(close.waitForNonExistence(timeout: 8), "공유 창이 닫히지 않았다")
+    }
+
+    /// 시스템 파일 창을 취소로 닫는다. 폴더 안에서 열리면 취소가 없으니 '둘러보기' 로 나간 뒤 취소한다.
+    func cancelFilePicker(_ what: String) {
+        func button(_ labels: [String]) -> XCUIElement {
+            app.navigationBars.buttons.matching(NSPredicate(format: "label IN %@", labels)).firstMatch
+        }
+        let cancel = button(["취소", "Cancel"]), browse = button(["둘러보기", "Browse"])
+        let end = Date().addingTimeInterval(15)
+        while !cancel.exists && !browse.exists && Date() < end { usleep(300_000) }
+        XCTAssertTrue(cancel.exists || browse.exists, "\(what) 를 눌러도 파일 창이 뜨지 않았다")
+        sleep(1)
+        dumpTree("picker-\(what)")
+        shot("picker-\(what)")
+        for _ in 0..<4 where !cancel.exists && browse.exists { browse.tap(); sleep(1) }
+        XCTAssertTrue(cancel.waitForExistence(timeout: 5), "\(what) 파일 창에서 취소로 나갈 길이 없다")
+        cancel.tap()
+        XCTAssertTrue(cancel.waitForNonExistence(timeout: 8), "\(what) 파일 창이 취소로 닫히지 않았다")
+    }
+
+    /// 설정의 줄(글이 부제와 함께 읽히는 줄도 있어 앞부분으로 찾는다).
+    func row(_ label: String) -> XCUIElement {
+        app.buttons.matching(NSPredicate(format: "label == %@ OR label BEGINSWITH %@", label, label + ",")).firstMatch
     }
 
     func shot(_ name: String) {

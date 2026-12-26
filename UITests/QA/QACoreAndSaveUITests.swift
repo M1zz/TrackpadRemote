@@ -12,11 +12,7 @@ final class QACoreUITests: QABase {
         XCTAssertTrue(app.staticTexts["Mac을 찾는 중…"].waitForExistence(timeout: 10), "찾는 중 안내가 없다")
         XCTAssertTrue(app.staticTexts["Mac에도 앱이 필요해요"].exists, "맥 앱 안내가 없다")
         sleep(2) // 첫 화면 자리 잡기 전에 누르면 XCUITest 가 누를 자리를 못 구한다
-        app.buttons[t.shareToMac].tap()
-        let airdrop = app.staticTexts["AirDrop"].firstMatch
-        XCTAssertTrue(airdrop.waitForExistence(timeout: 8), "공유 창(AirDrop)이 뜨지 않았다")
-        app.buttons["header.closeButton"].firstMatch.tap()
-        XCTAssertTrue(airdrop.waitForNonExistence(timeout: 5), "공유 창이 닫히지 않았다")
+        openAndCloseShareSheet(app.buttons[t.shareToMac])
         XCTAssertTrue(app.buttons[t.shareToMac].isHittable, "공유 창을 닫은 뒤 첫 화면으로 돌아오지 않았다")
     }
 
@@ -24,11 +20,9 @@ final class QACoreUITests: QABase {
     func testCore_SettingsMacAppLinkOpensShare() {
         launch()
         openSettings()
-        reveal(app.buttons[t.macAppLink]).tap()
-        let airdrop = app.staticTexts["AirDrop"].firstMatch
-        XCTAssertTrue(airdrop.waitForExistence(timeout: 8), "설정에서 링크 보내기를 눌러도 공유 창이 뜨지 않았다")
-        app.buttons["header.closeButton"].firstMatch.tap()
-        XCTAssertTrue(app.navigationBars[t.settings].waitForExistence(timeout: 5), "공유 창을 닫은 뒤 설정으로 돌아오지 않았다")
+        openAndCloseShareSheet(reveal(app.buttons[t.macAppLink]))
+        XCTAssertTrue(app.navigationBars[t.settings].exists, "공유 창을 닫은 뒤 설정으로 돌아오지 않았다")
+        XCTAssertTrue(app.buttons[t.macAppLink].isHittable, "공유 창을 닫은 뒤 설정을 누를 수 없다")
     }
 }
 
