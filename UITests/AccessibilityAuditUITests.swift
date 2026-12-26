@@ -42,7 +42,8 @@ final class AccessibilityAuditUITests: XCTestCase {
 }
 
 /// 시스템 접근성 점검을 화면 하나에 돌린다. 걸린 것은 모두 모아 한 번에 알린다.
-/// "글자가 끝까지 커지지 않는다" 는 글자가 커지며 화면 밖으로 밀려나도 걸리므로, 가장 큰 글씨로 다시 띄워 실제로 커지는지 재서 가린다.
+/// "글자가 끝까지 커지지 않는다" 와 "큰 글씨에서 잘릴 수 있다" 는 짐작이라(글자가 커지며 화면 밖으로 밀려나도 걸린다),
+/// 가장 큰 글씨로 다시 띄워 실제로 커지는지 재서 가린다.
 @MainActor
 struct ScreenAudit {
     let launch: ([String]) -> XCUIApplication
@@ -75,7 +76,7 @@ struct ScreenAudit {
                !screen.insetBy(dx: clippedEdge, dy: 0).contains(frame), clippedEdge > 0 || !screen.contains(frame) { return true }
             // 빈 입력 칸의 안내 글은 시스템이 폭에 맞춰 줄여 끝까지 보여 준다.
             if issue.auditType == .textClipped, element.elementType == .textField { return true }
-            if issue.auditType == .dynamicType, !element.label.isEmpty {
+            if issue.auditType == .dynamicType || issue.auditType == .textClipped, !element.label.isEmpty {
                 suspects[element.label] = frame.height
             } else {
                 found.append("\(issue.compactDescription) — '\(element.label)' \(frame)")
