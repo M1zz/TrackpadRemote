@@ -24,8 +24,9 @@ final class QALocaleUITests: QABase {
             list.swipeUp(velocity: .slow)
         }
         seen.append(("설정", settingsTexts))
-        for (screen, label) in [("피드백", t.feedback), ("Siri와 단축어", t.siri), ("백업", t.backup)] {
-            let b = reveal(app.buttons[label].firstMatch)
+        for (screen, label) in [("피드백", t.feedback), ("Siri와 단축어", t.siri), ("백업", t.backup),
+                                ("제스처", t.gestures), ("응원", t.support), ("내 데이터", t.myData), ("앞으로 만들 기능", t.coming)] {
+            let b = reveal(row(label))
             XCTAssertTrue(b.exists, "[\(text.lang)] \(label) 버튼이 없다")
             b.tap(); sleep(2)
             XCTAssertEqual(app.state, .runningForeground, "[\(text.lang)] \(screen) 에서 앱이 죽었다")
@@ -135,13 +136,72 @@ final class QAButtonsUITests: QABase {
         XCTAssertTrue(app.navigationBars[t.backup].waitForExistence(timeout: 5))
         for label in [t.exportFile, t.importFile] {
             app.buttons[label].tap()
-            sleep(3)
-            dumpTree("picker-\(label)")
-            let cancel = app.buttons.matching(NSPredicate(format: "label IN %@", ["취소", "Cancel"])).firstMatch
-            XCTAssertTrue(cancel.waitForExistence(timeout: 8), "\(label) 를 눌러도 파일 창이 뜨지 않았다")
-            cancel.tap()
+            cancelFilePicker(label)
             XCTAssertTrue(app.navigationBars[t.backup].waitForExistence(timeout: 5), "\(label) 창을 취소한 뒤 백업 화면으로 돌아오지 않았다")
+            XCTAssertTrue(app.buttons[t.backupNow].isHittable, "\(label) 창을 취소한 뒤 백업 화면을 누를 수 없다")
         }
+    }
+
+    /// 설정에서 제스처를 다시 볼 수 있고, 스토어가 약속한 제스처가 끝까지 적혀 있으며, 뒤로 돌아온다.
+    func testButtons_GesturesScreenListsPromisedGestures() {
+        launch()
+        openSettings()
+        reveal(row(t.gestures)).tap()
+        let bar = app.navigationBars[t.gestures]
+        XCTAssertTrue(bar.waitForExistence(timeout: 5), "제스처 화면이 열리지 않았다")
+        sleep(1)
+        var seen = Set<String>()
+        for i in 0..<8 {
+            // 화면 안에 실제로 보이는 줄만 센다
+            let w = app.windows.firstMatch.frame
+            for e in app.staticTexts.allElementsBoundByIndex where e.exists && w.contains(e.frame) { seen.insert(e.label) }
+            shot("gestures-\(i)")
+            let from = app.windows.firstMatch.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.7))
+            from.press(forDuration: 0.05, thenDragTo: from.withOffset(CGVector(dx: 0, dy: -110)), withVelocity: 300, thenHoldForDuration: 0.3)
+        }
+        print("QAGESTURES \(seen.sorted())")
+        for pattern in ["한 손가락으로 쓸기, .*움직이기", "탭, 클릭", "두 번 탭한 뒤 .*, 끌어서 옮기기", "두 손가락으로 탭, 오른쪽 클릭",
+                        "두 손가락으로 쓸기, 스크롤", "두 손가락을 .*, 축소와 확대", "세 손가락으로 탭.*, .*(찾|사전)",
+                        "(세|네) 손가락.*, .*(Mission Control|미션)", "(세|네) 손가락.*, .*Expos", "(세|네) 손가락.*, .*스페이스",
+                        "네 손가락.*, .*앱", "네 손가락.*, .*데스크"] {
+            XCTAssertTrue(seen.contains { $0.range(of: pattern, options: .regularExpression) != nil }, "제스처 안내에 없다: \(pattern) — 본 것: \(seen.sorted())")
+        }
+        bar.buttons.firstMatch.tap()
+        XCTAssertTrue(app.navigationBars[t.settings].waitForExistence(timeout: 5), "제스처에서 설정으로 돌아오지 못했다")
+    }
+
+    /// 응원하기 · 내 데이터 · 앞으로 만들 기능이 열리고 돌아온다(구매는 누르지 않는다).
+    func testButtons_OtherSettingsRowsOpenAndBack() {
+        launch()
+        openSettings()
+        for label in [t.support, t.myData, t.coming] {
+            reveal(row(label)).tap()
+            XCTAssertTrue(app.navigationBars[t.settings].waitForNonExistence(timeout: 5), "\(label) 을(를) 눌러도 화면이 바뀌지 않았다")
+            sleep(4)
+            dumpTree("row-\(label)")
+            shot("row-\(label)")
+            XCTAssertEqual(app.state, .runningForeground, "\(label) 에서 앱이 사라졌다")
+            app.navigationBars.element(boundBy: app.navigationBars.count - 1).buttons.firstMatch.tap()
+            XCTAssertTrue(app.navigationBars[t.settings].waitForExistence(timeout: 5), "\(label) 에서 설정으로 돌아오지 못했다")
+        }
+    }
+
+    /// 연결된 화면(README 의 연출 인자로 띄움, 실제 맥 연결 아님)에서 패드를 만져도 죽지 않고 설정이 열리고 돌아온다.
+    func testButtons_ConnectedScreenPadAndSettings() {
+        t = .ko
+        app.launchArguments = ["-AppleLanguages", "(ko)", "-AppleLocale", "ko_KR", "-screenshotState", "connected"]
+        app.launch()
+        let pad = app.otherElements["트랙패드"].firstMatch
+        XCTAssertTrue(pad.waitForExistence(timeout: 10), "연결된 화면에 트랙패드가 없다")
+        shot("connected")
+        pad.tap(); pad.doubleTap(); pad.twoFingerTap(); pad.swipeLeft()
+        pad.pinch(withScale: 1.5, velocity: 1)
+        pad.tap(withNumberOfTaps: 1, numberOfTouches: 3)
+        XCTAssertEqual(app.state, .runningForeground, "패드를 만지니 앱이 죽었다")
+        XCTAssertTrue(pad.exists, "패드를 만지니 패드가 사라졌다")
+        openSettings()
+        closeSettings()
+        XCTAssertTrue(pad.isHittable, "설정을 닫은 뒤 패드로 돌아오지 않았다")
     }
 
     /// 설정은 아래로 쓸어 내려도 닫힌다.

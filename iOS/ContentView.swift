@@ -62,7 +62,6 @@ struct ContentView: View {
         VStack(spacing: 0) {
             HStack {
                 Label(macName, systemImage: "laptopcomputer")
-                    .font(.footnote)
                     .foregroundStyle(.secondary)
                     .lineLimit(1)
                     .truncationMode(.middle)
@@ -72,17 +71,23 @@ struct ContentView: View {
                     isShowingSettings = true
                 } label: {
                     Image(systemName: "slider.horizontal.3")
-                        .font(.footnote)
+                        .frame(minWidth: 44, minHeight: 44)
+                        .contentShape(Rectangle())
                 }
                 .foregroundStyle(.secondary)
                 .accessibilityLabel("Settings")
 
-                Button("Disconnect") { connection.disconnect() }
-                    .font(.footnote)
-                    .foregroundStyle(.secondary)
+                Button {
+                    connection.disconnect()
+                } label: {
+                    Text("Disconnect")
+                        .frame(minWidth: 44, minHeight: 44)
+                        .contentShape(Rectangle())
+                }
+                .foregroundStyle(.secondary)
             }
+            .font(.body)
             .padding(.horizontal)
-            .padding(.top, 2)
 
             // Letterboxed to the Mac's aspect ratio: the pad is a scale model of
             // the desktop, so it must not be stretched to fill the phone.

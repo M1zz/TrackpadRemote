@@ -10,7 +10,7 @@ import LeeoKit
 ///
 /// 의견과 사용 통계는 다른 앱들과 같은 허브 컨테이너(public DB)로 가고, `appIdentifier` 로 나뉜다.
 enum TrackpadRemoteSpec: LeeoAppSpec {
-    /// 허브에서 이 앱을 묶는 식별 이름. 화면 이름은 `CFBundleDisplayName`(Trackpad)이 쓰인다.
+    /// 허브에서 이 앱을 묶는 식별 이름. 화면 이름은 `InfoPlist.xcstrings`(내패드 · NaePad)가 쓰인다.
     static let appName = "내패드"
     static let developerEmail = "leeo@kakao.com"
     static let appStoreID: String? = "6806889669"

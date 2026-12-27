@@ -32,6 +32,7 @@
 		E1E110D6E5933166A834FDCB /* CompanionWindow.swift in Sources */ = {isa = PBXBuildFile; fileRef = 50F97AD7F247A0462175479F /* CompanionWindow.swift */; };
 		E3EE9B8D074B54D77A107AD3 /* EventInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDAAAAF3104DE590AFF569FA /* EventInjector.swift */; };
 		EAEEF42FD269FEB76B4BD05A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */; };
+		A1D0C7E54B3F4E6A9C2B7F11 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A1D0C7E54B3F4E6A9C2B7F10 /* InfoPlist.xcstrings */; };
 		F593EE0C2A3666787C57D8B6 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EEF6DDD6AC41522FBDC6217E /* ContentView.swift */; };
 /* End PBXBuildFile section */
 
@@ -79,6 +80,7 @@
 		CDAAAAF3104DE590AFF569FA /* EventInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventInjector.swift; sourceTree = "<group>"; };
 		E44C57C096919664A0F77D7C /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		A1D0C7E54B3F4E6A9C2B7F10 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
 		EEF6DDD6AC41522FBDC6217E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -146,6 +148,7 @@
 				EEF6DDD6AC41522FBDC6217E /* ContentView.swift */,
 				9A9B1558B398D0D69E896BBC /* GestureOnboardingView.swift */,
 				EE1EEC4E25B3B14F65BFD431 /* Localizable.xcstrings */,
+				A1D0C7E54B3F4E6A9C2B7F10 /* InfoPlist.xcstrings */,
 				2D69C600F1886E4FA0C130DD /* PadSettings.swift */,
 				27F844A0CAEC120932A9AA5E /* PrivacyInfo.xcprivacy */,
 				8BCB58844A9B3745D2CD0D42 /* SettingsView.swift */,
@@ -354,6 +357,7 @@
 				40FEC58CF9B8F641F7BCE3B5 /* AppShortcuts.xcstrings in Resources */,
 				DF806B8DDD164D35126AC648 /* Assets-iOS.xcassets in Resources */,
 				EAEEF42FD269FEB76B4BD05A /* Localizable.xcstrings in Resources */,
+				A1D0C7E54B3F4E6A9C2B7F11 /* InfoPlist.xcstrings in Resources */,
 				AB30C58BD86724B0591D3AFC /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -753,7 +757,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.95.0;
+				minimumVersion = 4.1.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
