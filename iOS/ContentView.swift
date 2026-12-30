@@ -3,6 +3,7 @@
 //  TrackpadRemote (iOS)
 //
 
+import LeeoKit
 import SwiftUI
 
 struct ContentView: View {
@@ -29,12 +30,15 @@ struct ContentView: View {
             switch connection.state {
             case .connected(let macName):
                 trackpadSurface(macName: macName)
+                    // 연결되면 패드가 흐릿했다가 선명해지며 나타난다.
+                    .transition(.leeoBlur)
             case .connecting(let macName):
                 statusView(icon: "wifi", title: "Connecting to \(macName)…", spinning: true)
             case .searching:
                 searchingView
             }
         }
+        .animation(.easeOut(duration: 0.35), value: connection.state)
         .sheet(isPresented: $isShowingSettings) {
             SettingsView(settings: settings)
                 .presentationDragIndicator(.visible)
@@ -151,6 +155,7 @@ struct ContentView: View {
                                 }
                                 .buttonStyle(.plain)
                                 .accessibilityHint("Connects to this Mac")
+                                .transition(.leeoBlur)
                             }
                         }
                         .frame(maxWidth: 420)
@@ -175,6 +180,8 @@ struct ContentView: View {
                 }
                 .frame(maxWidth: .infinity, minHeight: proxy.size.height)
                 .padding(.vertical, 24)
+                // 찾은 Mac 이 툭 끼어들지 않고 흐릿했다가 선명해지며 줄에 들어온다.
+                .animation(.easeOut(duration: 0.3), value: connection.discoveredMacs)
             }
         }
     }
