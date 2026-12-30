@@ -8,6 +8,7 @@
 //  is no pad to try them on, and the searching screen already covers the Mac app.
 //
 
+import LeeoKit
 import SwiftUI
 
 /// One gesture and what it does on the Mac. Shared by the first-run guide and
@@ -127,9 +128,12 @@ struct GestureOnboardingView: View {
                         .font(.footnote)
                         .foregroundStyle(.secondary)
                 }
+                // 컷의 호흡: 안내가 열릴 때 제목이 먼저, 제스처 줄이 뒤따라 드러난다.
+                .leeoStagger(0)
                 VStack(alignment: .leading, spacing: 10) {
                     ForEach(items) { GestureRow(item: $0) }
                 }
+                .leeoStagger(2)
             }
             .frame(maxWidth: 560)
             .padding(.horizontal, 24)
